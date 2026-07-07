@@ -1,0 +1,68 @@
+[2026-07-07 11:44:19][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-07-07 11:44:19][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-07-07 11:44:19
+[2026-07-07 11:44:19][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS_TAPPNet\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-07-07-11-44-19.log
+[2026-07-07 11:44:19][INFO] TAPPNet_Vyw_train.py:576 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-07-07 11:44:19][INFO] TAPPNet_Vyw_train.py:578 - using objseekermodel-model: TAPPNet
+[2026-07-07 12:07:08][INFO] TAPPNet_Vyw_train.py:224 - ObjSeeker Epoch [0/300] mean IoU: 0.469951, best IoU: -1.000000
+[2026-07-07 12:07:08][INFO] TAPPNet_Vyw_train.py:244 - [Best Updated] Epoch 1: IoU improved to 0.469951. Saved to: .\model_TAPPNet\ObjSeeker\model_ObjSeeker.pth
+[2026-07-07 12:08:19][INFO] TAPPNet_Vyw_train.py:478 - 
+================ 二分类验证性能指标 ================
+[2026-07-07 12:08:19][INFO] TAPPNet_Vyw_train.py:480 - LR: 0.00133333
+[2026-07-07 12:08:19][INFO] TAPPNet_Vyw_train.py:481 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-07-07 12:08:19][INFO] TAPPNet_Vyw_train.py:485 - 前景(1)          0.5017    0.5434    0.6682    0.6682    0.5434    0.8674    0.0074    0.4566    
+[2026-07-07 12:08:19][INFO] TAPPNet_Vyw_train.py:496 - ---------------------------------------------
+[2026-07-07 12:08:19][INFO] TAPPNet_Vyw_train.py:497 - 前景IoU          0.5017    0.5434    0.6682    0.6682    0.5434    0.8674    0.0074    0.4566      lr=0.00133333
+[2026-07-07 12:08:19][INFO] TAPPNet_Vyw_train.py:509 - =======================================================
+
+[2026-07-07 12:31:11][INFO] TAPPNet_Vyw_train.py:224 - ObjSeeker Epoch [1/300] mean IoU: 0.535661, best IoU: 0.469951
+[2026-07-07 12:31:11][INFO] TAPPNet_Vyw_train.py:244 - [Best Updated] Epoch 2: IoU improved to 0.535661. Saved to: .\model_TAPPNet\ObjSeeker\model_ObjSeeker.pth
+[2026-07-07 12:32:14][INFO] TAPPNet_Vyw_train.py:478 - 
+================ 二分类验证性能指标 ================
+[2026-07-07 12:32:14][INFO] TAPPNet_Vyw_train.py:480 - LR: 0.001
+[2026-07-07 12:32:14][INFO] TAPPNet_Vyw_train.py:481 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-07-07 12:32:14][INFO] TAPPNet_Vyw_train.py:485 - 前景(1)          0.5711    0.6330    0.7270    0.7270    0.6330    0.8537    0.0096    0.3670    
+[2026-07-07 12:32:14][INFO] TAPPNet_Vyw_train.py:496 - ---------------------------------------------
+[2026-07-07 12:32:14][INFO] TAPPNet_Vyw_train.py:497 - 前景IoU          0.5711    0.6330    0.7270    0.7270    0.6330    0.8537    0.0096    0.3670      lr=0.001
+[2026-07-07 12:32:14][INFO] TAPPNet_Vyw_train.py:509 - =======================================================
+
+[2026-07-07 12:55:12][INFO] TAPPNet_Vyw_train.py:224 - ObjSeeker Epoch [2/300] mean IoU: 0.557200, best IoU: 0.535661
+[2026-07-07 12:55:12][INFO] TAPPNet_Vyw_train.py:244 - [Best Updated] Epoch 3: IoU improved to 0.557200. Saved to: .\model_TAPPNet\ObjSeeker\model_ObjSeeker.pth
+[2026-07-07 12:56:17][INFO] TAPPNet_Vyw_train.py:478 - 
+================ 二分类验证性能指标 ================
+[2026-07-07 12:56:17][INFO] TAPPNet_Vyw_train.py:480 - LR: 0.00075
+[2026-07-07 12:56:17][INFO] TAPPNet_Vyw_train.py:481 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-07-07 12:56:17][INFO] TAPPNet_Vyw_train.py:485 - 前景(1)          0.5190    0.5609    0.6833    0.6833    0.5609    0.8741    0.0072    0.4391    
+[2026-07-07 12:56:17][INFO] TAPPNet_Vyw_train.py:496 - ---------------------------------------------
+[2026-07-07 12:56:17][INFO] TAPPNet_Vyw_train.py:497 - 前景IoU          0.5190    0.5609    0.6833    0.6833    0.5609    0.8741    0.0072    0.4391      lr=0.00075
+[2026-07-07 12:56:17][INFO] TAPPNet_Vyw_train.py:509 - =======================================================
+
+[2026-07-07 13:26:04][INFO] TAPPNet_Vyw_train.py:224 - ObjSeeker Epoch [3/300] mean IoU: 0.571477, best IoU: 0.557200
+[2026-07-07 13:26:05][INFO] TAPPNet_Vyw_train.py:244 - [Best Updated] Epoch 4: IoU improved to 0.571477. Saved to: .\model_TAPPNet\ObjSeeker\model_ObjSeeker.pth
+[2026-07-07 13:27:07][INFO] TAPPNet_Vyw_train.py:478 - 
+================ 二分类验证性能指标 ================
+[2026-07-07 13:27:07][INFO] TAPPNet_Vyw_train.py:480 - LR: 0.0005625
+[2026-07-07 13:27:07][INFO] TAPPNet_Vyw_train.py:481 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-07-07 13:27:07][INFO] TAPPNet_Vyw_train.py:485 - 前景(1)          0.5996    0.6608    0.7497    0.7497    0.6608    0.8662    0.0091    0.3392    
+[2026-07-07 13:27:07][INFO] TAPPNet_Vyw_train.py:496 - ---------------------------------------------
+[2026-07-07 13:27:07][INFO] TAPPNet_Vyw_train.py:497 - 前景IoU          0.5996    0.6608    0.7497    0.7497    0.6608    0.8662    0.0091    0.3392      lr=0.0005625
+[2026-07-07 13:27:07][INFO] TAPPNet_Vyw_train.py:509 - =======================================================
+
+[2026-07-07 13:50:40][INFO] TAPPNet_Vyw_train.py:224 - ObjSeeker Epoch [4/300] mean IoU: 0.581462, best IoU: 0.571477
+[2026-07-07 13:50:40][INFO] TAPPNet_Vyw_train.py:244 - [Best Updated] Epoch 5: IoU improved to 0.581462. Saved to: .\model_TAPPNet\ObjSeeker\model_ObjSeeker.pth
+[2026-07-07 13:51:42][INFO] TAPPNet_Vyw_train.py:478 - 
+================ 二分类验证性能指标 ================
+[2026-07-07 13:51:42][INFO] TAPPNet_Vyw_train.py:480 - LR: 0.000421875
+[2026-07-07 13:51:42][INFO] TAPPNet_Vyw_train.py:481 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-07-07 13:51:42][INFO] TAPPNet_Vyw_train.py:485 - 前景(1)          0.5876    0.6364    0.7403    0.7403    0.6364    0.8847    0.0074    0.3636    
+[2026-07-07 13:51:42][INFO] TAPPNet_Vyw_train.py:496 - ---------------------------------------------
+[2026-07-07 13:51:42][INFO] TAPPNet_Vyw_train.py:497 - 前景IoU          0.5876    0.6364    0.7403    0.7403    0.6364    0.8847    0.0074    0.3636      lr=0.000421875
+[2026-07-07 13:51:42][INFO] TAPPNet_Vyw_train.py:509 - =======================================================
+

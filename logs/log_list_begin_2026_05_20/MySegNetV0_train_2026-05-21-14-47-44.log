@@ -1,0 +1,13 @@
+[2026-05-21 14:47:44][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-05-21 14:47:44][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-05-21 14:47:44
+[2026-05-21 14:47:44][INFO] logger.py:100 - ▶ Logging to: F:\code\logs\log_list_begin_2026_05_20\MySegNetV0_train_2026-05-21-14-47-44.log
+[2026-05-21 14:47:44][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:663 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-05-21 14:47:44][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:665 - using objseekermodel-model: RecallOrientedSegmentor

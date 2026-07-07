@@ -1,0 +1,25 @@
+[2026-06-19 18:15:03][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-06-19 18:15:03][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-06-19 18:15:03
+[2026-06-19 18:15:03][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-06-19-18-15-03.log
+[2026-06-19 18:15:03][INFO] train_cuda_RONetV9.py:554 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-06-19 18:15:03][INFO] train_cuda_RONetV9.py:556 - using objseekermodel-model: RONet_V9
+[2026-06-19 18:15:03][INFO] train_cuda_RONetV9.py:587 - Load historical best IoU from meta: -1.000000 (epoch=-1)
+[2026-06-19 18:45:46][INFO] train_cuda_RONetV9.py:204 - ObjSeeker Epoch [0/300] mean IoU: 0.046157, best IoU: -1.000000
+[2026-06-19 18:45:46][INFO] train_cuda_RONetV9.py:224 - [Best Updated] Epoch 1: IoU improved to 0.046157. Saved to: .\model_A520_RONetV9\ObjSeeker\model_ObjSeeker.pth
+[2026-06-19 18:47:10][INFO] train_cuda_RONetV9.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-19 18:47:10][INFO] train_cuda_RONetV9.py:459 - LR: 0.00133333
+[2026-06-19 18:47:10][INFO] train_cuda_RONetV9.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-19 18:47:10][INFO] train_cuda_RONetV9.py:464 - 前景(1)          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 18:47:10][INFO] train_cuda_RONetV9.py:475 - ---------------------------------------------
+[2026-06-19 18:47:10][INFO] train_cuda_RONetV9.py:476 - 前景IoU          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000      lr=0.00133333
+[2026-06-19 18:47:10][INFO] train_cuda_RONetV9.py:488 - =======================================================
+

@@ -1,0 +1,392 @@
+[2026-06-20 22:00:48][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-06-20 22:00:48][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-06-20 22:00:48
+[2026-06-20 22:00:48][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-06-20-22-00-48.log
+[2026-06-20 22:00:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:552 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-06-20 22:00:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:554 - using objseekermodel-model: BiSeNet
+[2026-06-20 22:01:01][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [0/300] mean IoU: 0.563304, best IoU: -1.000000
+[2026-06-20 22:01:01][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 1: IoU improved to 0.563304. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:01:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:01:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.00133333
+[2026-06-20 22:01:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:01:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.5937    0.7526    0.7451    0.7451    0.7526    0.7377    0.0207    0.2474    
+[2026-06-20 22:01:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:01:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.5937    0.7526    0.7451    0.7451    0.7526    0.7377    0.0207    0.2474      lr=0.00133333
+[2026-06-20 22:01:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:01:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [1/300] mean IoU: 0.647374, best IoU: 0.563304
+[2026-06-20 22:01:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 2: IoU improved to 0.647374. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:01:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:01:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.001
+[2026-06-20 22:01:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:01:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.5760    0.9277    0.7310    0.7310    0.9277    0.6031    0.0472    0.0723    
+[2026-06-20 22:01:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:01:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.5760    0.9277    0.7310    0.7310    0.9277    0.6031    0.0472    0.0723      lr=0.001
+[2026-06-20 22:01:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:01:31][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [2/300] mean IoU: 0.669970, best IoU: 0.647374
+[2026-06-20 22:01:31][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 3: IoU improved to 0.669970. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:01:33][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:01:33][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.00075
+[2026-06-20 22:01:33][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:01:33][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6495    0.8474    0.7875    0.7875    0.8474    0.7355    0.0235    0.1526    
+[2026-06-20 22:01:33][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:01:33][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6495    0.8474    0.7875    0.7875    0.8474    0.7355    0.0235    0.1526      lr=0.00075
+[2026-06-20 22:01:33][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:01:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [3/300] mean IoU: 0.675284, best IoU: 0.669970
+[2026-06-20 22:01:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 4: IoU improved to 0.675284. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:01:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:01:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.0005625
+[2026-06-20 22:01:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:01:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.5977    0.9158    0.7482    0.7482    0.9158    0.6324    0.0411    0.0842    
+[2026-06-20 22:01:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:01:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.5977    0.9158    0.7482    0.7482    0.9158    0.6324    0.0411    0.0842      lr=0.0005625
+[2026-06-20 22:01:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:01:59][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [4/300] mean IoU: 0.683279, best IoU: 0.675284
+[2026-06-20 22:01:59][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 5: IoU improved to 0.683279. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:02:01][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:02:01][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.000421875
+[2026-06-20 22:02:01][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:02:01][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6233    0.9156    0.7679    0.7679    0.9156    0.6613    0.0362    0.0844    
+[2026-06-20 22:02:01][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:02:01][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6233    0.9156    0.7679    0.7679    0.9156    0.6613    0.0362    0.0844      lr=0.000421875
+[2026-06-20 22:02:01][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:02:13][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [5/300] mean IoU: 0.688871, best IoU: 0.683279
+[2026-06-20 22:02:13][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 6: IoU improved to 0.688871. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:02:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:02:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.000316406
+[2026-06-20 22:02:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:02:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6402    0.8970    0.7807    0.7807    0.8970    0.6910    0.0310    0.1030    
+[2026-06-20 22:02:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:02:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6402    0.8970    0.7807    0.7807    0.8970    0.6910    0.0310    0.1030      lr=0.000316406
+[2026-06-20 22:02:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:02:30][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [6/300] mean IoU: 0.691465, best IoU: 0.688871
+[2026-06-20 22:02:30][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 7: IoU improved to 0.691465. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:02:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:02:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.000237305
+[2026-06-20 22:02:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:02:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6272    0.9072    0.7709    0.7709    0.9072    0.6702    0.0345    0.0928    
+[2026-06-20 22:02:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:02:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6272    0.9072    0.7709    0.7709    0.9072    0.6702    0.0345    0.0928      lr=0.000237305
+[2026-06-20 22:02:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:02:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [7/300] mean IoU: 0.699007, best IoU: 0.691465
+[2026-06-20 22:02:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 8: IoU improved to 0.699007. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:02:50][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:02:50][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.000177979
+[2026-06-20 22:02:50][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:02:50][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6398    0.9002    0.7804    0.7804    0.9002    0.6887    0.0314    0.0998    
+[2026-06-20 22:02:50][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:02:50][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6398    0.9002    0.7804    0.7804    0.9002    0.6887    0.0314    0.0998      lr=0.000177979
+[2026-06-20 22:02:50][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:03:05][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [8/300] mean IoU: 0.701131, best IoU: 0.699007
+[2026-06-20 22:03:05][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 9: IoU improved to 0.701131. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:03:07][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:03:07][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.000133484
+[2026-06-20 22:03:07][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:03:07][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6485    0.8854    0.7868    0.7868    0.8854    0.7080    0.0282    0.1146    
+[2026-06-20 22:03:07][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:03:07][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6485    0.8854    0.7868    0.7868    0.8854    0.7080    0.0282    0.1146      lr=0.000133484
+[2026-06-20 22:03:07][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:03:22][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [9/300] mean IoU: 0.703986, best IoU: 0.701131
+[2026-06-20 22:03:22][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 10: IoU improved to 0.703986. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:03:24][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:03:24][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 0.000100113
+[2026-06-20 22:03:24][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:03:24][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6450    0.8914    0.7842    0.7842    0.8914    0.6999    0.0295    0.1086    
+[2026-06-20 22:03:24][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:03:24][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6450    0.8914    0.7842    0.7842    0.8914    0.6999    0.0295    0.1086      lr=0.000100113
+[2026-06-20 22:03:24][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:03:38][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [10/300] mean IoU: 0.705921, best IoU: 0.703986
+[2026-06-20 22:03:39][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 11: IoU improved to 0.705921. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:03:42][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:03:42][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 7.50847e-05
+[2026-06-20 22:03:42][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:03:42][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6325    0.9046    0.7749    0.7749    0.9046    0.6777    0.0332    0.0954    
+[2026-06-20 22:03:42][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:03:42][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6325    0.9046    0.7749    0.7749    0.9046    0.6777    0.0332    0.0954      lr=7.50847e-05
+[2026-06-20 22:03:42][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:03:56][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [11/300] mean IoU: 0.708411, best IoU: 0.705921
+[2026-06-20 22:03:56][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 12: IoU improved to 0.708411. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:03:58][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:03:58][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 5.63135e-05
+[2026-06-20 22:03:58][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:03:58][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6350    0.9072    0.7768    0.7768    0.9072    0.6791    0.0331    0.0928    
+[2026-06-20 22:03:58][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:03:58][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6350    0.9072    0.7768    0.7768    0.9072    0.6791    0.0331    0.0928      lr=5.63135e-05
+[2026-06-20 22:03:58][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:04:13][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [12/300] mean IoU: 0.706399, best IoU: 0.708411
+[2026-06-20 22:04:15][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:04:15][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 4.22351e-05
+[2026-06-20 22:04:15][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:04:15][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6350    0.9072    0.7768    0.7768    0.9072    0.6791    0.0331    0.0928    
+[2026-06-20 22:04:15][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:04:15][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6350    0.9072    0.7768    0.7768    0.9072    0.6791    0.0331    0.0928      lr=4.22351e-05
+[2026-06-20 22:04:15][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:04:30][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [13/300] mean IoU: 0.709197, best IoU: 0.708411
+[2026-06-20 22:04:30][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 14: IoU improved to 0.709197. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:04:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:04:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 3.16764e-05
+[2026-06-20 22:04:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:04:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6253    0.9101    0.7695    0.7695    0.9101    0.6665    0.0352    0.0899    
+[2026-06-20 22:04:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:04:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6253    0.9101    0.7695    0.7695    0.9101    0.6665    0.0352    0.0899      lr=3.16764e-05
+[2026-06-20 22:04:32][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:04:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [14/300] mean IoU: 0.709706, best IoU: 0.709197
+[2026-06-20 22:04:47][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 15: IoU improved to 0.709706. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:04:49][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:04:49][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 2.37573e-05
+[2026-06-20 22:04:49][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:04:49][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6538    0.8961    0.7906    0.7906    0.8961    0.7074    0.0286    0.1039    
+[2026-06-20 22:04:49][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:04:49][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6538    0.8961    0.7906    0.7906    0.8961    0.7074    0.0286    0.1039      lr=2.37573e-05
+[2026-06-20 22:04:49][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:05:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [15/300] mean IoU: 0.711121, best IoU: 0.709706
+[2026-06-20 22:05:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 16: IoU improved to 0.711121. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:05:06][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:05:06][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 1.78179e-05
+[2026-06-20 22:05:06][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:05:06][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6468    0.8971    0.7855    0.7855    0.8971    0.6986    0.0299    0.1029    
+[2026-06-20 22:05:06][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:05:06][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6468    0.8971    0.7855    0.7855    0.8971    0.6986    0.0299    0.1029      lr=1.78179e-05
+[2026-06-20 22:05:06][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:05:21][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [16/300] mean IoU: 0.711482, best IoU: 0.711121
+[2026-06-20 22:05:21][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 17: IoU improved to 0.711482. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:05:23][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:05:23][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 1.33635e-05
+[2026-06-20 22:05:23][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:05:23][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945    
+[2026-06-20 22:05:23][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:05:23][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945      lr=1.33635e-05
+[2026-06-20 22:05:23][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:05:38][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [17/300] mean IoU: 0.710565, best IoU: 0.711482
+[2026-06-20 22:05:41][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:05:41][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 1.00226e-05
+[2026-06-20 22:05:41][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:05:41][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945    
+[2026-06-20 22:05:41][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:05:41][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945      lr=1.00226e-05
+[2026-06-20 22:05:41][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:05:55][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [18/300] mean IoU: 0.710981, best IoU: 0.711482
+[2026-06-20 22:05:57][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:05:57][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 7.51695e-06
+[2026-06-20 22:05:57][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:05:57][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945    
+[2026-06-20 22:05:57][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:05:57][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945      lr=7.51695e-06
+[2026-06-20 22:05:57][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:06:11][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [19/300] mean IoU: 0.710702, best IoU: 0.711482
+[2026-06-20 22:06:14][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:06:14][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 5.63771e-06
+[2026-06-20 22:06:14][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:06:14][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945    
+[2026-06-20 22:06:14][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:06:14][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945      lr=5.63771e-06
+[2026-06-20 22:06:14][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:06:28][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [20/300] mean IoU: 0.711173, best IoU: 0.711482
+[2026-06-20 22:06:31][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:06:31][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 4.22828e-06
+[2026-06-20 22:06:31][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:06:31][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945    
+[2026-06-20 22:06:31][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:06:31][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6436    0.9055    0.7831    0.7831    0.9055    0.6899    0.0314    0.0945      lr=4.22828e-06
+[2026-06-20 22:06:31][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:06:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [21/300] mean IoU: 0.712047, best IoU: 0.711482
+[2026-06-20 22:06:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 22: IoU improved to 0.712047. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:06:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:06:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 3.17121e-06
+[2026-06-20 22:06:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:06:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6351    0.9034    0.7768    0.7768    0.9034    0.6814    0.0326    0.0966    
+[2026-06-20 22:06:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:06:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6351    0.9034    0.7768    0.7768    0.9034    0.6814    0.0326    0.0966      lr=3.17121e-06
+[2026-06-20 22:06:48][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:07:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [22/300] mean IoU: 0.713615, best IoU: 0.712047
+[2026-06-20 22:07:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:222 - [Best Updated] Epoch 23: IoU improved to 0.713615. Saved to: .\model_A520_BiSeNet_Doubao_Crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:07:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:07:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 2.37841e-06
+[2026-06-20 22:07:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:07:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:07:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:07:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=2.37841e-06
+[2026-06-20 22:07:04][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:07:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [23/300] mean IoU: 0.712384, best IoU: 0.713615
+[2026-06-20 22:07:21][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:07:21][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 1.78381e-06
+[2026-06-20 22:07:21][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:07:21][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:07:21][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:07:21][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=1.78381e-06
+[2026-06-20 22:07:21][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:07:35][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [24/300] mean IoU: 0.710813, best IoU: 0.713615
+[2026-06-20 22:07:38][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:07:38][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 1.33786e-06
+[2026-06-20 22:07:38][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:07:38][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:07:38][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:07:38][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=1.33786e-06
+[2026-06-20 22:07:38][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:07:52][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [25/300] mean IoU: 0.709769, best IoU: 0.713615
+[2026-06-20 22:07:55][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:07:55][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 1.00339e-06
+[2026-06-20 22:07:55][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:07:55][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:07:55][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:07:55][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=1.00339e-06
+[2026-06-20 22:07:55][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:08:09][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [26/300] mean IoU: 0.713302, best IoU: 0.713615
+[2026-06-20 22:08:11][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:08:11][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 7.52543e-07
+[2026-06-20 22:08:11][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:08:11][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:08:11][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:08:11][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=7.52543e-07
+[2026-06-20 22:08:11][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:08:26][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [27/300] mean IoU: 0.709792, best IoU: 0.713615
+[2026-06-20 22:08:28][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:08:28][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 5.64408e-07
+[2026-06-20 22:08:28][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:08:28][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:08:28][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:08:28][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=5.64408e-07
+[2026-06-20 22:08:28][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:08:43][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [28/300] mean IoU: 0.710611, best IoU: 0.713615
+[2026-06-20 22:08:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:08:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 4.23306e-07
+[2026-06-20 22:08:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:08:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:08:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:08:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=4.23306e-07
+[2026-06-20 22:08:45][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:08:59][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [29/300] mean IoU: 0.710867, best IoU: 0.713615
+[2026-06-20 22:09:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:09:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 3.17479e-07
+[2026-06-20 22:09:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:09:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:09:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:09:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=3.17479e-07
+[2026-06-20 22:09:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:09:16][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [30/300] mean IoU: 0.712795, best IoU: 0.713615
+[2026-06-20 22:09:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:09:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 2.38109e-07
+[2026-06-20 22:09:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:09:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:09:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:09:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=2.38109e-07
+[2026-06-20 22:09:19][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:09:34][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [31/300] mean IoU: 0.710535, best IoU: 0.713615
+[2026-06-20 22:09:36][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:09:36][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 1.78582e-07
+[2026-06-20 22:09:36][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:09:36][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:09:36][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:09:36][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=1.78582e-07
+[2026-06-20 22:09:36][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:09:51][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [32/300] mean IoU: 0.711784, best IoU: 0.713615
+[2026-06-20 22:09:53][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:09:53][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 1.33937e-07
+[2026-06-20 22:09:53][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:09:53][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:09:53][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:09:53][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=1.33937e-07
+[2026-06-20 22:09:53][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:10:08][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [33/300] mean IoU: 0.711922, best IoU: 0.713615
+[2026-06-20 22:10:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:10:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 1.00452e-07
+[2026-06-20 22:10:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:10:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:10:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:10:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=1.00452e-07
+[2026-06-20 22:10:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:10:24][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [34/300] mean IoU: 0.713098, best IoU: 0.713615
+[2026-06-20 22:10:27][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:10:27][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 7.53393e-08
+[2026-06-20 22:10:27][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:10:27][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:10:27][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:10:27][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=7.53393e-08
+[2026-06-20 22:10:27][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:11:02][INFO] trainElse_cuda_BiSeNet_Doubao.py:202 - ObjSeeker Epoch [35/300] mean IoU: 0.711817, best IoU: 0.713615
+[2026-06-20 22:11:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:11:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:457 - LR: 5.65045e-08
+[2026-06-20 22:11:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:11:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:462 - 前景(1)          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097    
+[2026-06-20 22:11:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:473 - ---------------------------------------------
+[2026-06-20 22:11:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:474 - 前景IoU          0.6506    0.8903    0.7883    0.7883    0.8903    0.7073    0.0285    0.1097      lr=5.65045e-08
+[2026-06-20 22:11:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:486 - =======================================================
+
+[2026-06-20 22:11:10][INFO] trainElse_cuda_BiSeNet_Doubao.py:634 - Early stop: lr below 1e-06 for 10 consecutive epochs.

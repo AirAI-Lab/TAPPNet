@@ -1,0 +1,326 @@
+[2026-06-25 22:44:17][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-06-25 22:44:17][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-06-25 22:44:17
+[2026-06-25 22:44:17][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-06-25-22-44-17.log
+[2026-06-25 22:44:17][INFO] train_cuda_RONetV12.py:554 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-06-25 22:44:17][INFO] train_cuda_RONetV12.py:556 - using objseekermodel-model: RONet_V12
+[2026-06-25 23:05:55][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [0/300] mean IoU: 0.461910, best IoU: -1.000000
+[2026-06-25 23:05:55][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 1: IoU improved to 0.461910. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-25 23:07:09][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-25 23:07:09][INFO] train_cuda_RONetV12.py:459 - LR: 0.00133333
+[2026-06-25 23:07:09][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-25 23:07:09][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5547    0.7385    0.7135    0.7135    0.7385    0.6902    0.0295    0.2615    
+[2026-06-25 23:07:09][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-25 23:07:09][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5547    0.7385    0.7135    0.7135    0.7385    0.6902    0.0295    0.2615      lr=0.00133333
+[2026-06-25 23:07:09][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-25 23:28:25][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [1/300] mean IoU: 0.546011, best IoU: 0.461910
+[2026-06-25 23:28:25][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 2: IoU improved to 0.546011. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-25 23:29:23][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-25 23:29:23][INFO] train_cuda_RONetV12.py:459 - LR: 0.001
+[2026-06-25 23:29:23][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-25 23:29:23][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5003    0.6613    0.6669    0.6669    0.6613    0.6727    0.0286    0.3387    
+[2026-06-25 23:29:23][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-25 23:29:23][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5003    0.6613    0.6669    0.6669    0.6613    0.6727    0.0286    0.3387      lr=0.001
+[2026-06-25 23:29:23][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-25 23:50:32][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [2/300] mean IoU: 0.569245, best IoU: 0.546011
+[2026-06-25 23:50:33][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 3: IoU improved to 0.569245. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-25 23:51:31][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-25 23:51:31][INFO] train_cuda_RONetV12.py:459 - LR: 0.00075
+[2026-06-25 23:51:31][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-25 23:51:31][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6178    0.7181    0.7638    0.7638    0.7181    0.8156    0.0144    0.2819    
+[2026-06-25 23:51:31][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-25 23:51:31][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6178    0.7181    0.7638    0.7638    0.7181    0.8156    0.0144    0.2819      lr=0.00075
+[2026-06-25 23:51:31][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 00:12:39][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [3/300] mean IoU: 0.583999, best IoU: 0.569245
+[2026-06-26 00:12:39][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 4: IoU improved to 0.583999. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 00:13:36][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 00:13:36][INFO] train_cuda_RONetV12.py:459 - LR: 0.0005625
+[2026-06-26 00:13:36][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 00:13:36][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6036    0.7680    0.7528    0.7528    0.7680    0.7382    0.0242    0.2320    
+[2026-06-26 00:13:36][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 00:13:36][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6036    0.7680    0.7528    0.7528    0.7680    0.7382    0.0242    0.2320      lr=0.0005625
+[2026-06-26 00:13:36][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 00:34:44][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [4/300] mean IoU: 0.593941, best IoU: 0.583999
+[2026-06-26 00:34:44][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 5: IoU improved to 0.593941. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 00:35:42][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 00:35:42][INFO] train_cuda_RONetV12.py:459 - LR: 0.000421875
+[2026-06-26 00:35:42][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 00:35:42][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6107    0.7470    0.7583    0.7583    0.7470    0.7699    0.0198    0.2530    
+[2026-06-26 00:35:42][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 00:35:42][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6107    0.7470    0.7583    0.7583    0.7470    0.7699    0.0198    0.2530      lr=0.000421875
+[2026-06-26 00:35:42][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 00:56:52][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [5/300] mean IoU: 0.599880, best IoU: 0.593941
+[2026-06-26 00:56:52][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 6: IoU improved to 0.599880. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 00:57:50][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 00:57:50][INFO] train_cuda_RONetV12.py:459 - LR: 0.000316406
+[2026-06-26 00:57:50][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 00:57:50][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6053    0.7049    0.7541    0.7541    0.7049    0.8107    0.0146    0.2951    
+[2026-06-26 00:57:50][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 00:57:50][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6053    0.7049    0.7541    0.7541    0.7049    0.8107    0.0146    0.2951      lr=0.000316406
+[2026-06-26 00:57:50][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 01:18:59][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [6/300] mean IoU: 0.606070, best IoU: 0.599880
+[2026-06-26 01:18:59][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 7: IoU improved to 0.606070. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 01:19:57][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 01:19:57][INFO] train_cuda_RONetV12.py:459 - LR: 0.000237305
+[2026-06-26 01:19:57][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 01:19:57][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5896    0.7663    0.7419    0.7419    0.7663    0.7190    0.0266    0.2337    
+[2026-06-26 01:19:57][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 01:19:57][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5896    0.7663    0.7419    0.7419    0.7663    0.7190    0.0266    0.2337      lr=0.000237305
+[2026-06-26 01:19:57][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 01:41:05][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [7/300] mean IoU: 0.611101, best IoU: 0.606070
+[2026-06-26 01:41:05][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 8: IoU improved to 0.611101. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 01:42:04][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 01:42:04][INFO] train_cuda_RONetV12.py:459 - LR: 0.000177979
+[2026-06-26 01:42:04][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 01:42:04][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6136    0.7595    0.7606    0.7606    0.7595    0.7616    0.0211    0.2405    
+[2026-06-26 01:42:04][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 01:42:04][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6136    0.7595    0.7606    0.7606    0.7595    0.7616    0.0211    0.2405      lr=0.000177979
+[2026-06-26 01:42:04][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 02:03:15][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [8/300] mean IoU: 0.613360, best IoU: 0.611101
+[2026-06-26 02:03:15][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 9: IoU improved to 0.613360. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 02:04:13][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 02:04:13][INFO] train_cuda_RONetV12.py:459 - LR: 0.000133484
+[2026-06-26 02:04:13][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 02:04:13][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6044    0.7492    0.7534    0.7534    0.7492    0.7577    0.0213    0.2508    
+[2026-06-26 02:04:13][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 02:04:13][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6044    0.7492    0.7534    0.7534    0.7492    0.7577    0.0213    0.2508      lr=0.000133484
+[2026-06-26 02:04:13][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 02:25:21][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [9/300] mean IoU: 0.616373, best IoU: 0.613360
+[2026-06-26 02:25:21][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 10: IoU improved to 0.616373. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 02:26:19][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 02:26:19][INFO] train_cuda_RONetV12.py:459 - LR: 0.000100113
+[2026-06-26 02:26:19][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 02:26:19][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6113    0.7731    0.7588    0.7588    0.7731    0.7450    0.0234    0.2269    
+[2026-06-26 02:26:19][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 02:26:19][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6113    0.7731    0.7588    0.7588    0.7731    0.7450    0.0234    0.2269      lr=0.000100113
+[2026-06-26 02:26:19][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 02:47:28][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [10/300] mean IoU: 0.618417, best IoU: 0.616373
+[2026-06-26 02:47:28][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 11: IoU improved to 0.618417. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 02:48:36][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 02:48:36][INFO] train_cuda_RONetV12.py:459 - LR: 7.50847e-05
+[2026-06-26 02:48:36][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 02:48:36][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5881    0.7652    0.7407    0.7407    0.7652    0.7177    0.0267    0.2348    
+[2026-06-26 02:48:36][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 02:48:36][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5881    0.7652    0.7407    0.7407    0.7652    0.7177    0.0267    0.2348      lr=7.50847e-05
+[2026-06-26 02:48:36][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 03:09:46][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [11/300] mean IoU: 0.620280, best IoU: 0.618417
+[2026-06-26 03:09:46][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 12: IoU improved to 0.620280. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 03:10:44][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 03:10:44][INFO] train_cuda_RONetV12.py:459 - LR: 5.63135e-05
+[2026-06-26 03:10:44][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 03:10:44][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6129    0.6883    0.7600    0.7600    0.6883    0.8484    0.0109    0.3117    
+[2026-06-26 03:10:44][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 03:10:44][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6129    0.6883    0.7600    0.7600    0.6883    0.8484    0.0109    0.3117      lr=5.63135e-05
+[2026-06-26 03:10:44][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 03:32:01][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [12/300] mean IoU: 0.621260, best IoU: 0.620280
+[2026-06-26 03:32:01][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 13: IoU improved to 0.621260. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 03:33:01][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 03:33:01][INFO] train_cuda_RONetV12.py:459 - LR: 4.22351e-05
+[2026-06-26 03:33:01][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 03:33:01][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6107    0.6794    0.7583    0.7583    0.6794    0.8581    0.0100    0.3206    
+[2026-06-26 03:33:01][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 03:33:01][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6107    0.6794    0.7583    0.7583    0.6794    0.8581    0.0100    0.3206      lr=4.22351e-05
+[2026-06-26 03:33:01][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 03:54:15][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [13/300] mean IoU: 0.622147, best IoU: 0.621260
+[2026-06-26 03:54:15][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 14: IoU improved to 0.622147. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 03:55:13][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 03:55:13][INFO] train_cuda_RONetV12.py:459 - LR: 3.16764e-05
+[2026-06-26 03:55:13][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 03:55:13][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6153    0.7514    0.7618    0.7618    0.7514    0.7726    0.0197    0.2486    
+[2026-06-26 03:55:13][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 03:55:13][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6153    0.7514    0.7618    0.7618    0.7514    0.7726    0.0197    0.2486      lr=3.16764e-05
+[2026-06-26 03:55:13][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 04:16:24][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [14/300] mean IoU: 0.622626, best IoU: 0.622147
+[2026-06-26 04:16:24][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 15: IoU improved to 0.622626. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 04:17:22][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 04:17:22][INFO] train_cuda_RONetV12.py:459 - LR: 2.37573e-05
+[2026-06-26 04:17:22][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 04:17:22][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5836    0.7505    0.7370    0.7370    0.7505    0.7241    0.0254    0.2495    
+[2026-06-26 04:17:22][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 04:17:22][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5836    0.7505    0.7370    0.7370    0.7505    0.7241    0.0254    0.2495      lr=2.37573e-05
+[2026-06-26 04:17:22][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 04:38:31][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [15/300] mean IoU: 0.623730, best IoU: 0.622626
+[2026-06-26 04:38:31][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 16: IoU improved to 0.623730. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 04:39:29][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 04:39:29][INFO] train_cuda_RONetV12.py:459 - LR: 1.78179e-05
+[2026-06-26 04:39:29][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 04:39:29][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6120    0.7219    0.7593    0.7593    0.7219    0.8008    0.0160    0.2781    
+[2026-06-26 04:39:29][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 04:39:29][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6120    0.7219    0.7593    0.7593    0.7219    0.8008    0.0160    0.2781      lr=1.78179e-05
+[2026-06-26 04:39:29][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 05:00:41][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [16/300] mean IoU: 0.623936, best IoU: 0.623730
+[2026-06-26 05:00:41][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 17: IoU improved to 0.623936. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 05:01:39][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 05:01:39][INFO] train_cuda_RONetV12.py:459 - LR: 1.33635e-05
+[2026-06-26 05:01:39][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 05:01:39][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5899    0.7092    0.7420    0.7420    0.7092    0.7780    0.0180    0.2908    
+[2026-06-26 05:01:39][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 05:01:39][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5899    0.7092    0.7420    0.7420    0.7092    0.7780    0.0180    0.2908      lr=1.33635e-05
+[2026-06-26 05:01:39][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 05:22:49][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [17/300] mean IoU: 0.624112, best IoU: 0.623936
+[2026-06-26 05:22:49][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 18: IoU improved to 0.624112. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 05:23:47][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 05:23:47][INFO] train_cuda_RONetV12.py:459 - LR: 1.00226e-05
+[2026-06-26 05:23:47][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 05:23:47][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5807    0.7393    0.7347    0.7347    0.7393    0.7302    0.0243    0.2607    
+[2026-06-26 05:23:47][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 05:23:47][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5807    0.7393    0.7347    0.7347    0.7393    0.7302    0.0243    0.2607      lr=1.00226e-05
+[2026-06-26 05:23:47][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 05:44:56][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [18/300] mean IoU: 0.624449, best IoU: 0.624112
+[2026-06-26 05:44:56][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 19: IoU improved to 0.624449. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 05:45:54][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 05:45:54][INFO] train_cuda_RONetV12.py:459 - LR: 7.51695e-06
+[2026-06-26 05:45:54][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 05:45:54][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6008    0.7561    0.7506    0.7506    0.7561    0.7452    0.0230    0.2439    
+[2026-06-26 05:45:54][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 05:45:54][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6008    0.7561    0.7506    0.7506    0.7561    0.7452    0.0230    0.2439      lr=7.51695e-06
+[2026-06-26 05:45:54][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 06:07:08][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [19/300] mean IoU: 0.624696, best IoU: 0.624449
+[2026-06-26 06:07:08][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 20: IoU improved to 0.624696. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 06:08:06][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 06:08:06][INFO] train_cuda_RONetV12.py:459 - LR: 5.63771e-06
+[2026-06-26 06:08:06][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 06:08:06][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5932    0.7731    0.7446    0.7446    0.7731    0.7182    0.0270    0.2269    
+[2026-06-26 06:08:06][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 06:08:06][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5932    0.7731    0.7446    0.7446    0.7731    0.7182    0.0270    0.2269      lr=5.63771e-06
+[2026-06-26 06:08:06][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 06:29:17][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [20/300] mean IoU: 0.624798, best IoU: 0.624696
+[2026-06-26 06:29:17][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 21: IoU improved to 0.624798. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 06:30:25][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 06:30:25][INFO] train_cuda_RONetV12.py:459 - LR: 4.22828e-06
+[2026-06-26 06:30:25][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 06:30:25][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5968    0.6762    0.7475    0.7475    0.6762    0.8354    0.0118    0.3238    
+[2026-06-26 06:30:25][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 06:30:25][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5968    0.6762    0.7475    0.7475    0.6762    0.8354    0.0118    0.3238      lr=4.22828e-06
+[2026-06-26 06:30:25][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 06:51:37][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [21/300] mean IoU: 0.624476, best IoU: 0.624798
+[2026-06-26 06:52:35][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 06:52:35][INFO] train_cuda_RONetV12.py:459 - LR: 3.17121e-06
+[2026-06-26 06:52:35][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 06:52:35][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5964    0.6763    0.7472    0.7472    0.6763    0.8346    0.0119    0.3237    
+[2026-06-26 06:52:35][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 06:52:35][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5964    0.6763    0.7472    0.7472    0.6763    0.8346    0.0119    0.3237      lr=3.17121e-06
+[2026-06-26 06:52:35][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 07:13:46][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [22/300] mean IoU: 0.624643, best IoU: 0.624798
+[2026-06-26 07:14:43][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 07:14:43][INFO] train_cuda_RONetV12.py:459 - LR: 2.37841e-06
+[2026-06-26 07:14:43][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 07:14:43][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5971    0.6768    0.7477    0.7477    0.6768    0.8353    0.0119    0.3232    
+[2026-06-26 07:14:43][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 07:14:43][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5971    0.6768    0.7477    0.7477    0.6768    0.8353    0.0119    0.3232      lr=2.37841e-06
+[2026-06-26 07:14:43][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 07:35:56][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [23/300] mean IoU: 0.624748, best IoU: 0.624798
+[2026-06-26 07:36:53][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 07:36:53][INFO] train_cuda_RONetV12.py:459 - LR: 1.78381e-06
+[2026-06-26 07:36:53][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 07:36:53][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.5972    0.6768    0.7478    0.7478    0.6768    0.8355    0.0118    0.3232    
+[2026-06-26 07:36:53][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 07:36:53][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.5972    0.6768    0.7478    0.7478    0.6768    0.8355    0.0118    0.3232      lr=1.78381e-06
+[2026-06-26 07:36:53][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 07:58:02][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [24/300] mean IoU: 0.625004, best IoU: 0.624798
+[2026-06-26 07:58:02][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 25: IoU improved to 0.625004. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 07:59:00][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 07:59:00][INFO] train_cuda_RONetV12.py:459 - LR: 1.33786e-06
+[2026-06-26 07:59:00][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 07:59:00][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6291    0.7319    0.7723    0.7723    0.7319    0.8175    0.0145    0.2681    
+[2026-06-26 07:59:00][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 07:59:00][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6291    0.7319    0.7723    0.7723    0.7319    0.8175    0.0145    0.2681      lr=1.33786e-06
+[2026-06-26 07:59:00][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 08:20:14][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [25/300] mean IoU: 0.624766, best IoU: 0.625004
+[2026-06-26 08:21:13][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 08:21:13][INFO] train_cuda_RONetV12.py:459 - LR: 1.00339e-06
+[2026-06-26 08:21:13][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 08:21:13][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6292    0.7318    0.7724    0.7724    0.7318    0.8178    0.0145    0.2682    
+[2026-06-26 08:21:13][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 08:21:13][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6292    0.7318    0.7724    0.7724    0.7318    0.8178    0.0145    0.2682      lr=1.00339e-06
+[2026-06-26 08:21:13][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 08:42:24][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [26/300] mean IoU: 0.624510, best IoU: 0.625004
+[2026-06-26 08:43:22][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 08:43:22][INFO] train_cuda_RONetV12.py:459 - LR: 7.52543e-07
+[2026-06-26 08:43:22][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 08:43:22][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6312    0.7315    0.7739    0.7739    0.7315    0.8215    0.0141    0.2685    
+[2026-06-26 08:43:22][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 08:43:22][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6312    0.7315    0.7739    0.7739    0.7315    0.8215    0.0141    0.2685      lr=7.52543e-07
+[2026-06-26 08:43:22][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 09:04:33][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [27/300] mean IoU: 0.624936, best IoU: 0.625004
+[2026-06-26 09:05:31][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 09:05:31][INFO] train_cuda_RONetV12.py:459 - LR: 5.64408e-07
+[2026-06-26 09:05:31][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 09:05:31][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6293    0.7318    0.7725    0.7725    0.7318    0.8179    0.0145    0.2682    
+[2026-06-26 09:05:31][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 09:05:31][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6293    0.7318    0.7725    0.7725    0.7318    0.8179    0.0145    0.2682      lr=5.64408e-07
+[2026-06-26 09:05:31][INFO] train_cuda_RONetV12.py:488 - =======================================================
+
+[2026-06-26 09:30:53][INFO] train_cuda_RONetV12.py:204 - ObjSeeker Epoch [28/300] mean IoU: 0.625111, best IoU: 0.625004
+[2026-06-26 09:30:53][INFO] train_cuda_RONetV12.py:224 - [Best Updated] Epoch 29: IoU improved to 0.625111. Saved to: .\model_A520_RONetV12\ObjSeeker\model_ObjSeeker.pth
+[2026-06-26 09:31:53][INFO] train_cuda_RONetV12.py:457 - 
+================ 二分类验证性能指标 ================
+[2026-06-26 09:31:53][INFO] train_cuda_RONetV12.py:459 - LR: 4.23306e-07
+[2026-06-26 09:31:53][INFO] train_cuda_RONetV12.py:460 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-26 09:31:53][INFO] train_cuda_RONetV12.py:464 - 前景(1)          0.6070    0.7426    0.7555    0.7555    0.7426    0.7688    0.0198    0.2574    
+[2026-06-26 09:31:53][INFO] train_cuda_RONetV12.py:475 - ---------------------------------------------
+[2026-06-26 09:31:53][INFO] train_cuda_RONetV12.py:476 - 前景IoU          0.6070    0.7426    0.7555    0.7555    0.7426    0.7688    0.0198    0.2574      lr=4.23306e-07
+[2026-06-26 09:31:53][INFO] train_cuda_RONetV12.py:488 - =======================================================
+

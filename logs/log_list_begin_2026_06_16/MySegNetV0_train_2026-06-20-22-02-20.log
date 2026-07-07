@@ -1,0 +1,393 @@
+[2026-06-20 22:02:20][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-06-20 22:02:20][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-06-20 22:02:20
+[2026-06-20 22:02:20][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-06-20-22-02-20.log
+[2026-06-20 22:02:20][INFO] train_cuda_RONetV9_Crack.py:552 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-06-20 22:02:20][INFO] train_cuda_RONetV9_Crack.py:554 - using objseekermodel-model: RONet_V9
+[2026-06-20 22:02:42][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [0/300] mean IoU: 0.462420, best IoU: -1.000000
+[2026-06-20 22:02:42][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 1: IoU improved to 0.462420. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:02:45][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:02:45][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.00133333
+[2026-06-20 22:02:45][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:02:45][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.4705    0.9265    0.6399    0.6399    0.9265    0.4888    0.0749    0.0735    
+[2026-06-20 22:02:45][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:02:45][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.4705    0.9265    0.6399    0.6399    0.9265    0.4888    0.0749    0.0735      lr=0.00133333
+[2026-06-20 22:02:45][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:03:05][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [1/300] mean IoU: 0.610820, best IoU: 0.462420
+[2026-06-20 22:03:05][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 2: IoU improved to 0.610820. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:03:08][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:03:08][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.001
+[2026-06-20 22:03:08][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:03:08][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6337    0.8572    0.7758    0.7758    0.8572    0.7085    0.0272    0.1428    
+[2026-06-20 22:03:08][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:03:08][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6337    0.8572    0.7758    0.7758    0.8572    0.7085    0.0272    0.1428      lr=0.001
+[2026-06-20 22:03:08][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:03:28][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [2/300] mean IoU: 0.644011, best IoU: 0.610820
+[2026-06-20 22:03:28][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 3: IoU improved to 0.644011. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:03:31][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:03:31][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.00075
+[2026-06-20 22:03:31][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:03:31][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6038    0.8944    0.7530    0.7530    0.8944    0.6502    0.0372    0.1056    
+[2026-06-20 22:03:31][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:03:31][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6038    0.8944    0.7530    0.7530    0.8944    0.6502    0.0372    0.1056      lr=0.00075
+[2026-06-20 22:03:31][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:03:50][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [3/300] mean IoU: 0.657899, best IoU: 0.644011
+[2026-06-20 22:03:50][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 4: IoU improved to 0.657899. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:03:53][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:03:53][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.0005625
+[2026-06-20 22:03:53][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:03:53][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6362    0.8590    0.7777    0.7777    0.8590    0.7104    0.0271    0.1410    
+[2026-06-20 22:03:53][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:03:53][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6362    0.8590    0.7777    0.7777    0.8590    0.7104    0.0271    0.1410      lr=0.0005625
+[2026-06-20 22:03:53][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:04:13][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [4/300] mean IoU: 0.670038, best IoU: 0.657899
+[2026-06-20 22:04:13][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 5: IoU improved to 0.670038. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:04:15][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:04:15][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.000421875
+[2026-06-20 22:04:15][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:04:15][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6026    0.9160    0.7521    0.7521    0.9160    0.6379    0.0402    0.0840    
+[2026-06-20 22:04:15][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:04:15][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6026    0.9160    0.7521    0.7521    0.9160    0.6379    0.0402    0.0840      lr=0.000421875
+[2026-06-20 22:04:15][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:04:36][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [5/300] mean IoU: 0.679436, best IoU: 0.670038
+[2026-06-20 22:04:36][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 6: IoU improved to 0.679436. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:04:38][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:04:38][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.000316406
+[2026-06-20 22:04:38][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:04:38][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6404    0.8650    0.7808    0.7808    0.8650    0.7115    0.0271    0.1350    
+[2026-06-20 22:04:38][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:04:38][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6404    0.8650    0.7808    0.7808    0.8650    0.7115    0.0271    0.1350      lr=0.000316406
+[2026-06-20 22:04:38][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:04:58][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [6/300] mean IoU: 0.684113, best IoU: 0.679436
+[2026-06-20 22:04:58][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 7: IoU improved to 0.684113. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:05:01][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:05:01][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.000237305
+[2026-06-20 22:05:01][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:05:01][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6233    0.9257    0.7680    0.7680    0.9257    0.6562    0.0375    0.0743    
+[2026-06-20 22:05:01][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:05:01][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6233    0.9257    0.7680    0.7680    0.9257    0.6562    0.0375    0.0743      lr=0.000237305
+[2026-06-20 22:05:01][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:05:21][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [7/300] mean IoU: 0.689881, best IoU: 0.684113
+[2026-06-20 22:05:21][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 8: IoU improved to 0.689881. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:05:23][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:05:23][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.000177979
+[2026-06-20 22:05:23][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:05:23][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6435    0.9128    0.7831    0.7831    0.9128    0.6856    0.0323    0.0872    
+[2026-06-20 22:05:23][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:05:23][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6435    0.9128    0.7831    0.7831    0.9128    0.6856    0.0323    0.0872      lr=0.000177979
+[2026-06-20 22:05:23][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:05:43][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [8/300] mean IoU: 0.689647, best IoU: 0.689881
+[2026-06-20 22:05:46][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:05:46][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.000133484
+[2026-06-20 22:05:46][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:05:46][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6435    0.9128    0.7831    0.7831    0.9128    0.6856    0.0323    0.0872    
+[2026-06-20 22:05:46][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:05:46][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6435    0.9128    0.7831    0.7831    0.9128    0.6856    0.0323    0.0872      lr=0.000133484
+[2026-06-20 22:05:46][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:06:06][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [9/300] mean IoU: 0.697428, best IoU: 0.689881
+[2026-06-20 22:06:06][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 10: IoU improved to 0.697428. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:06:09][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:06:09][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 0.000100113
+[2026-06-20 22:06:09][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:06:09][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6457    0.9070    0.7847    0.7847    0.9070    0.6916    0.0313    0.0930    
+[2026-06-20 22:06:09][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:06:09][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6457    0.9070    0.7847    0.7847    0.9070    0.6916    0.0313    0.0930      lr=0.000100113
+[2026-06-20 22:06:09][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:06:29][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [10/300] mean IoU: 0.697073, best IoU: 0.697428
+[2026-06-20 22:06:31][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:06:31][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 7.50847e-05
+[2026-06-20 22:06:31][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:06:31][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6457    0.9070    0.7847    0.7847    0.9070    0.6916    0.0313    0.0930    
+[2026-06-20 22:06:31][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:06:31][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6457    0.9070    0.7847    0.7847    0.9070    0.6916    0.0313    0.0930      lr=7.50847e-05
+[2026-06-20 22:06:31][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:06:51][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [11/300] mean IoU: 0.701267, best IoU: 0.697428
+[2026-06-20 22:06:51][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 12: IoU improved to 0.701267. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:06:54][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:06:54][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 5.63135e-05
+[2026-06-20 22:06:54][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:06:54][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6505    0.8814    0.7882    0.7882    0.8814    0.7128    0.0274    0.1186    
+[2026-06-20 22:06:54][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:06:54][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6505    0.8814    0.7882    0.7882    0.8814    0.7128    0.0274    0.1186      lr=5.63135e-05
+[2026-06-20 22:06:54][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:07:14][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [12/300] mean IoU: 0.701940, best IoU: 0.701267
+[2026-06-20 22:07:14][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 13: IoU improved to 0.701940. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:07:17][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:07:17][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 4.22351e-05
+[2026-06-20 22:07:17][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:07:17][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6389    0.8934    0.7797    0.7797    0.8934    0.6916    0.0308    0.1066    
+[2026-06-20 22:07:17][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:07:17][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6389    0.8934    0.7797    0.7797    0.8934    0.6916    0.0308    0.1066      lr=4.22351e-05
+[2026-06-20 22:07:17][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:07:37][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [13/300] mean IoU: 0.703929, best IoU: 0.701940
+[2026-06-20 22:07:37][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 14: IoU improved to 0.703929. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:07:39][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:07:39][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 3.16764e-05
+[2026-06-20 22:07:39][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:07:39][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6634    0.8576    0.7977    0.7977    0.8576    0.7456    0.0226    0.1424    
+[2026-06-20 22:07:39][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:07:39][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6634    0.8576    0.7977    0.7977    0.8576    0.7456    0.0226    0.1424      lr=3.16764e-05
+[2026-06-20 22:07:39][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:07:59][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [14/300] mean IoU: 0.705092, best IoU: 0.703929
+[2026-06-20 22:07:59][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 15: IoU improved to 0.705092. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:08:02][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:08:02][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 2.37573e-05
+[2026-06-20 22:08:02][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:08:02][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6669    0.8598    0.8002    0.8002    0.8598    0.7484    0.0223    0.1402    
+[2026-06-20 22:08:02][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:08:02][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6669    0.8598    0.8002    0.8002    0.8598    0.7484    0.0223    0.1402      lr=2.37573e-05
+[2026-06-20 22:08:02][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:08:22][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [15/300] mean IoU: 0.703830, best IoU: 0.705092
+[2026-06-20 22:08:25][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:08:25][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 1.78179e-05
+[2026-06-20 22:08:25][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:08:25][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6669    0.8598    0.8002    0.8002    0.8598    0.7484    0.0223    0.1402    
+[2026-06-20 22:08:25][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:08:25][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6669    0.8598    0.8002    0.8002    0.8598    0.7484    0.0223    0.1402      lr=1.78179e-05
+[2026-06-20 22:08:25][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:08:44][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [16/300] mean IoU: 0.705264, best IoU: 0.705092
+[2026-06-20 22:08:44][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 17: IoU improved to 0.705264. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:08:47][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:08:47][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 1.33635e-05
+[2026-06-20 22:08:47][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:08:47][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6478    0.8690    0.7863    0.7863    0.8690    0.7180    0.0264    0.1310    
+[2026-06-20 22:08:47][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:08:47][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6478    0.8690    0.7863    0.7863    0.8690    0.7180    0.0264    0.1310      lr=1.33635e-05
+[2026-06-20 22:08:47][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:09:07][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [17/300] mean IoU: 0.706124, best IoU: 0.705264
+[2026-06-20 22:09:07][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 18: IoU improved to 0.706124. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:09:09][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:09:09][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 1.00226e-05
+[2026-06-20 22:09:09][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:09:09][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6504    0.8673    0.7882    0.7882    0.8673    0.7223    0.0258    0.1327    
+[2026-06-20 22:09:09][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:09:09][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6504    0.8673    0.7882    0.7882    0.8673    0.7223    0.0258    0.1327      lr=1.00226e-05
+[2026-06-20 22:09:09][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:09:29][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [18/300] mean IoU: 0.707031, best IoU: 0.706124
+[2026-06-20 22:09:29][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 19: IoU improved to 0.707031. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:09:32][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:09:32][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 7.51695e-06
+[2026-06-20 22:09:32][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:09:32][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6536    0.8723    0.7905    0.7905    0.8723    0.7227    0.0259    0.1277    
+[2026-06-20 22:09:32][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:09:32][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6536    0.8723    0.7905    0.7905    0.8723    0.7227    0.0259    0.1277      lr=7.51695e-06
+[2026-06-20 22:09:32][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:09:52][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [19/300] mean IoU: 0.708683, best IoU: 0.707031
+[2026-06-20 22:09:52][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 20: IoU improved to 0.708683. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:09:55][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:09:55][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 5.63771e-06
+[2026-06-20 22:09:55][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:09:55][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257    
+[2026-06-20 22:09:55][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:09:55][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257      lr=5.63771e-06
+[2026-06-20 22:09:55][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:10:15][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [20/300] mean IoU: 0.705287, best IoU: 0.708683
+[2026-06-20 22:10:18][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:10:18][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 4.22828e-06
+[2026-06-20 22:10:18][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:10:18][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257    
+[2026-06-20 22:10:18][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:10:18][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257      lr=4.22828e-06
+[2026-06-20 22:10:18][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:10:59][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [21/300] mean IoU: 0.706790, best IoU: 0.708683
+[2026-06-20 22:11:07][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:11:07][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 3.17121e-06
+[2026-06-20 22:11:07][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:11:07][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257    
+[2026-06-20 22:11:07][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:11:07][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257      lr=3.17121e-06
+[2026-06-20 22:11:07][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:12:16][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [22/300] mean IoU: 0.708270, best IoU: 0.708683
+[2026-06-20 22:12:25][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:12:25][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 2.37841e-06
+[2026-06-20 22:12:25][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:12:25][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257    
+[2026-06-20 22:12:25][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:12:25][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257      lr=2.37841e-06
+[2026-06-20 22:12:25][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:13:35][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [23/300] mean IoU: 0.706814, best IoU: 0.708683
+[2026-06-20 22:13:44][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:13:44][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 1.78381e-06
+[2026-06-20 22:13:44][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:13:44][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257    
+[2026-06-20 22:13:44][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:13:44][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257      lr=1.78381e-06
+[2026-06-20 22:13:44][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:14:53][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [24/300] mean IoU: 0.705743, best IoU: 0.708683
+[2026-06-20 22:14:59][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:14:59][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 1.33786e-06
+[2026-06-20 22:14:59][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:14:59][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257    
+[2026-06-20 22:14:59][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:14:59][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257      lr=1.33786e-06
+[2026-06-20 22:14:59][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:15:16][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [25/300] mean IoU: 0.708246, best IoU: 0.708683
+[2026-06-20 22:15:19][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:15:19][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 1.00339e-06
+[2026-06-20 22:15:19][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:15:19][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257    
+[2026-06-20 22:15:19][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:15:19][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257      lr=1.00339e-06
+[2026-06-20 22:15:19][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:15:36][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [26/300] mean IoU: 0.707654, best IoU: 0.708683
+[2026-06-20 22:15:38][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:15:38][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 7.52543e-07
+[2026-06-20 22:15:38][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:15:38][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257    
+[2026-06-20 22:15:38][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:15:38][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6586    0.8743    0.7941    0.7941    0.8743    0.7275    0.0253    0.1257      lr=7.52543e-07
+[2026-06-20 22:15:38][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:15:56][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [27/300] mean IoU: 0.709262, best IoU: 0.708683
+[2026-06-20 22:15:56][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 28: IoU improved to 0.709262. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:15:58][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:15:58][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 5.64408e-07
+[2026-06-20 22:15:58][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:15:58][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280    
+[2026-06-20 22:15:58][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:15:58][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280      lr=5.64408e-07
+[2026-06-20 22:15:58][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:16:15][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [28/300] mean IoU: 0.707299, best IoU: 0.709262
+[2026-06-20 22:16:17][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:16:17][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 4.23306e-07
+[2026-06-20 22:16:17][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:16:17][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280    
+[2026-06-20 22:16:17][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:16:17][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280      lr=4.23306e-07
+[2026-06-20 22:16:17][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:16:34][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [29/300] mean IoU: 0.706271, best IoU: 0.709262
+[2026-06-20 22:16:36][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:16:36][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 3.17479e-07
+[2026-06-20 22:16:36][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:16:36][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280    
+[2026-06-20 22:16:36][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:16:36][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280      lr=3.17479e-07
+[2026-06-20 22:16:36][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:16:53][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [30/300] mean IoU: 0.705909, best IoU: 0.709262
+[2026-06-20 22:16:55][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:16:55][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 2.38109e-07
+[2026-06-20 22:16:55][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:16:55][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280    
+[2026-06-20 22:16:55][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:16:55][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280      lr=2.38109e-07
+[2026-06-20 22:16:55][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:17:12][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [31/300] mean IoU: 0.707012, best IoU: 0.709262
+[2026-06-20 22:17:14][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:17:14][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 1.78582e-07
+[2026-06-20 22:17:14][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:17:14][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280    
+[2026-06-20 22:17:14][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:17:14][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280      lr=1.78582e-07
+[2026-06-20 22:17:14][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:17:31][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [32/300] mean IoU: 0.707683, best IoU: 0.709262
+[2026-06-20 22:17:34][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:17:34][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 1.33937e-07
+[2026-06-20 22:17:34][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:17:34][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280    
+[2026-06-20 22:17:34][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:17:34][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280      lr=1.33937e-07
+[2026-06-20 22:17:34][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:17:49][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [33/300] mean IoU: 0.706981, best IoU: 0.709262
+[2026-06-20 22:17:52][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:17:52][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 1.00452e-07
+[2026-06-20 22:17:52][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:17:52][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280    
+[2026-06-20 22:17:52][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:17:52][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280      lr=1.00452e-07
+[2026-06-20 22:17:52][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:18:08][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [34/300] mean IoU: 0.708451, best IoU: 0.709262
+[2026-06-20 22:18:10][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:18:10][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 7.53393e-08
+[2026-06-20 22:18:10][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:18:10][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280    
+[2026-06-20 22:18:10][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:18:10][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6523    0.8720    0.7895    0.7895    0.8720    0.7213    0.0260    0.1280      lr=7.53393e-08
+[2026-06-20 22:18:10][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:18:28][INFO] train_cuda_RONetV9_Crack.py:202 - ObjSeeker Epoch [35/300] mean IoU: 0.709420, best IoU: 0.709262
+[2026-06-20 22:18:28][INFO] train_cuda_RONetV9_Crack.py:222 - [Best Updated] Epoch 36: IoU improved to 0.709420. Saved to: .\model_A520_RONetV9_Doubao_crack\ObjSeeker\model_ObjSeeker.pth
+[2026-06-20 22:18:30][INFO] train_cuda_RONetV9_Crack.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-20 22:18:30][INFO] train_cuda_RONetV9_Crack.py:457 - LR: 5.65045e-08
+[2026-06-20 22:18:30][INFO] train_cuda_RONetV9_Crack.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-20 22:18:30][INFO] train_cuda_RONetV9_Crack.py:462 - 前景(1)          0.6612    0.8705    0.7960    0.7960    0.8705    0.7333    0.0245    0.1295    
+[2026-06-20 22:18:30][INFO] train_cuda_RONetV9_Crack.py:473 - ---------------------------------------------
+[2026-06-20 22:18:30][INFO] train_cuda_RONetV9_Crack.py:474 - 前景IoU          0.6612    0.8705    0.7960    0.7960    0.8705    0.7333    0.0245    0.1295      lr=5.65045e-08
+[2026-06-20 22:18:30][INFO] train_cuda_RONetV9_Crack.py:486 - =======================================================
+
+[2026-06-20 22:18:30][INFO] train_cuda_RONetV9_Crack.py:634 - Early stop: lr below 1e-06 for 10 consecutive epochs.

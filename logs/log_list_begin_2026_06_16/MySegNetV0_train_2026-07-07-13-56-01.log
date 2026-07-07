@@ -1,0 +1,35 @@
+[2026-07-07 13:56:01][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-07-07 13:56:01][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-07-07 13:56:01
+[2026-07-07 13:56:01][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS_TAPPNet\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-07-07-13-56-01.log
+[2026-07-07 13:56:01][INFO] TAPPNet_Vyw_train.py:726 - Load Pre-trained ObjSeeker Model: .\model_TAPPNet\ObjSeeker\model_ObjSeeker.pth
+[2026-07-07 13:56:01][INFO] TAPPNet_Vyw_train.py:728 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-07-07 13:56:01][INFO] TAPPNet_Vyw_train.py:730 - using objseekermodel-model: TAPPNet
+[2026-07-07 13:56:02][INFO] TAPPNet_Vyw_train.py:763 - Load historical best IoU from meta: 0.581462 (epoch=5)
+[2026-07-07 14:19:52][INFO] TAPPNet_Vyw_train.py:224 - ObjSeeker Epoch [0/300] mean IoU: 0.380547, best IoU: 0.581462
+[2026-07-07 14:21:03][INFO] TAPPNet_Vyw_train.py:478 - 
+================ 二分类验证性能指标 ================
+[2026-07-07 14:21:03][INFO] TAPPNet_Vyw_train.py:480 - LR: 0.00133333
+[2026-07-07 14:21:03][INFO] TAPPNet_Vyw_train.py:481 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-07-07 14:21:03][INFO] TAPPNet_Vyw_train.py:485 - 前景(1)          0.5873    0.6360    0.7400    0.7400    0.6360    0.8846    0.0074    0.3640    
+[2026-07-07 14:21:03][INFO] TAPPNet_Vyw_train.py:496 - ---------------------------------------------
+[2026-07-07 14:21:03][INFO] TAPPNet_Vyw_train.py:497 - 前景IoU          0.5873    0.6360    0.7400    0.7400    0.6360    0.8846    0.0074    0.3640      lr=0.00133333
+[2026-07-07 14:21:03][INFO] TAPPNet_Vyw_train.py:509 - =======================================================
+
+[2026-07-07 14:22:29][INFO] TAPPNet_Vyw_train.py:631 - 
+================ 膨胀标签验证性能指标 ================
+[2026-07-07 14:22:29][INFO] TAPPNet_Vyw_train.py:633 - LR: 0.00133333
+[2026-07-07 14:22:29][INFO] TAPPNet_Vyw_train.py:634 - 膨胀参数: kernel=7, iterations=2
+[2026-07-07 14:22:29][INFO] TAPPNet_Vyw_train.py:635 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-07-07 14:22:29][INFO] TAPPNet_Vyw_train.py:639 - 前景(1)          0.4113    0.4184    0.5828    0.5828    0.4184    0.9605    0.0027    0.5816    
+[2026-07-07 14:22:29][INFO] TAPPNet_Vyw_train.py:650 - ---------------------------------------------
+[2026-07-07 14:22:29][INFO] TAPPNet_Vyw_train.py:651 - 前景IoU          0.4113    0.4184    0.5828    0.5828    0.4184    0.9605    0.0027    0.5816      lr=0.00133333
+[2026-07-07 14:22:29][INFO] TAPPNet_Vyw_train.py:663 - =======================================================
+

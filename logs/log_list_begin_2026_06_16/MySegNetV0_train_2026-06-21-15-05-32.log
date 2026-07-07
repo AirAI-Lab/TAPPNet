@@ -1,0 +1,25 @@
+[2026-06-21 15:05:32][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-06-21 15:05:32][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-06-21 15:05:32
+[2026-06-21 15:05:32][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-06-21-15-05-32.log
+[2026-06-21 15:05:32][INFO] train_cuda_RONetV9_MF.py:550 - Load Pre-trained ObjSeeker Model: .\model_A520_RONetV9_Doubao\ObjSeeker\model_ObjSeeker.pth
+[2026-06-21 15:05:32][INFO] train_cuda_RONetV9_MF.py:552 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-06-21 15:05:32][INFO] train_cuda_RONetV9_MF.py:554 - using objseekermodel-model: RONet_V9
+[2026-06-21 15:05:32][INFO] train_cuda_RONetV9_MF.py:585 - Load historical best IoU from meta: 0.616413 (epoch=30)
+[2026-06-21 15:06:20][INFO] train_cuda_RONetV9_MF.py:202 - ObjSeeker Epoch [0/300] mean IoU: 0.310135, best IoU: 0.616413
+[2026-06-21 15:06:36][INFO] train_cuda_RONetV9_MF.py:455 - 
+================ 二分类验证性能指标 ================
+[2026-06-21 15:06:36][INFO] train_cuda_RONetV9_MF.py:457 - LR: 0.00133333
+[2026-06-21 15:06:36][INFO] train_cuda_RONetV9_MF.py:458 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-06-21 15:06:36][INFO] train_cuda_RONetV9_MF.py:462 - 前景(1)          0.0777    0.0852    0.1441    0.1441    0.0852    0.4676    0.0084    0.9148    
+[2026-06-21 15:06:36][INFO] train_cuda_RONetV9_MF.py:473 - ---------------------------------------------
+[2026-06-21 15:06:36][INFO] train_cuda_RONetV9_MF.py:474 - 前景IoU          0.0777    0.0852    0.1441    0.1441    0.0852    0.4676    0.0084    0.9148      lr=0.00133333
+[2026-06-21 15:06:36][INFO] train_cuda_RONetV9_MF.py:486 - =======================================================
+

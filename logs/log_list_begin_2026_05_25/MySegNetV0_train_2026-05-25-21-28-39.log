@@ -1,0 +1,577 @@
+[2026-05-25 21:28:39][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-05-25 21:28:39][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-05-25 21:28:39
+[2026-05-25 21:28:39][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS\logs\log_list_begin_2026_05_25\MySegNetV0_train_2026-05-25-21-28-39.log
+[2026-05-25 21:28:39][INFO] trainElse_cuda_BiSeNet.py:724 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-05-25 21:28:39][INFO] trainElse_cuda_BiSeNet.py:726 - using objseekermodel-model: BiSeNet
+[2026-05-25 22:00:19][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [0/300] mean IoU: 0.448992, best IoU: -1.000000
+[2026-05-25 22:00:19][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 1: IoU improved to 0.448992. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.00133333
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9480    0.0000    0.9733    0.9733    0.9937    0.9537    0.5426    0.0063    
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.5725    0.7107    0.7281    0.7281    0.6491    0.8291    0.0078    0.3509    
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1145    0.1421    0.1456    0.1456    0.1298    0.1658    0.0016    0.8702      lr=0.00133333
+[2026-05-25 22:02:12][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-25 22:31:27][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [1/300] mean IoU: 0.488710, best IoU: 0.448992
+[2026-05-25 22:31:28][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 2: IoU improved to 0.488710. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.001
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9554    0.0000    0.9772    0.9772    0.9892    0.9655    0.3976    0.0108    
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.6579    0.8261    0.7936    0.7936    0.8230    0.7663    0.0146    0.1770    
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1316    0.1652    0.1587    0.1587    0.1646    0.1533    0.0029    0.8354      lr=0.001
+[2026-05-25 22:33:01][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-25 23:01:46][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [2/300] mean IoU: 0.506686, best IoU: 0.488710
+[2026-05-25 23:01:46][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 3: IoU improved to 0.506686. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.00075
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9542    0.0000    0.9766    0.9766    0.9944    0.9594    0.4737    0.0056    
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.6552    0.8074    0.7917    0.7917    0.7420    0.8485    0.0077    0.2580    
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1310    0.1615    0.1583    0.1583    0.1484    0.1697    0.0015    0.8516      lr=0.00075
+[2026-05-25 23:03:18][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-25 23:32:15][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [3/300] mean IoU: 0.519008, best IoU: 0.506686
+[2026-05-25 23:32:16][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 4: IoU improved to 0.519008. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.0005625
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9567    0.0000    0.9779    0.9779    0.9920    0.9642    0.4148    0.0080    
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.6993    0.8737    0.8231    0.8231    0.8234    0.8227    0.0103    0.1766    
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1399    0.1747    0.1646    0.1646    0.1647    0.1645    0.0021    0.8353      lr=0.0005625
+[2026-05-25 23:33:48][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 00:02:43][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [4/300] mean IoU: 0.530306, best IoU: 0.519008
+[2026-05-26 00:02:43][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 5: IoU improved to 0.530306. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.000421875
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9563    0.0000    0.9777    0.9777    0.9943    0.9615    0.4483    0.0057    
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.6906    0.8492    0.8170    0.8170    0.7810    0.8564    0.0076    0.2190    
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1381    0.1698    0.1634    0.1634    0.1562    0.1713    0.0015    0.8438      lr=0.000421875
+[2026-05-26 00:04:16][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 00:33:11][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [5/300] mean IoU: 0.539170, best IoU: 0.530306
+[2026-05-26 00:33:11][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 6: IoU improved to 0.539170. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.000316406
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9576    0.0000    0.9783    0.9783    0.9917    0.9653    0.4009    0.0083    
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7133    0.8723    0.8327    0.8327    0.8438    0.8218    0.0107    0.1562    
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1427    0.1745    0.1665    0.1665    0.1688    0.1644    0.0021    0.8312      lr=0.000316406
+[2026-05-26 00:34:43][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 01:03:29][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [6/300] mean IoU: 0.546002, best IoU: 0.539170
+[2026-05-26 01:03:30][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 7: IoU improved to 0.546002. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.000237305
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9582    0.0000    0.9786    0.9786    0.9933    0.9644    0.4122    0.0067    
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7197    0.8846    0.8370    0.8370    0.8301    0.8440    0.0089    0.1699    
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1439    0.1769    0.1674    0.1674    0.1660    0.1688    0.0018    0.8340      lr=0.000237305
+[2026-05-26 01:05:02][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 01:34:05][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [7/300] mean IoU: 0.549197, best IoU: 0.546002
+[2026-05-26 01:34:05][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 8: IoU improved to 0.549197. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.000177979
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9576    0.0000    0.9783    0.9783    0.9939    0.9632    0.4265    0.0061    
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7180    0.8781    0.8358    0.8358    0.8158    0.8569    0.0079    0.1842    
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1436    0.1756    0.1672    0.1672    0.1632    0.1714    0.0016    0.8368      lr=0.000177979
+[2026-05-26 01:35:38][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 02:04:20][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [8/300] mean IoU: 0.551832, best IoU: 0.549197
+[2026-05-26 02:04:20][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 9: IoU improved to 0.551832. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.000133484
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9579    0.0000    0.9785    0.9785    0.9916    0.9658    0.3957    0.0084    
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7261    0.8961    0.8413    0.8413    0.8567    0.8265    0.0105    0.1433    
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1452    0.1792    0.1683    0.1683    0.1713    0.1653    0.0021    0.8287      lr=0.000133484
+[2026-05-26 02:05:53][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 02:34:50][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [9/300] mean IoU: 0.554414, best IoU: 0.551832
+[2026-05-26 02:34:50][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 10: IoU improved to 0.554414. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 0.000100113
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9926    0.9659    0.3937    0.0074    
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7328    0.8983    0.8458    0.8458    0.8557    0.8361    0.0098    0.1443    
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1466    0.1797    0.1692    0.1692    0.1711    0.1672    0.0020    0.8289      lr=0.000100113
+[2026-05-26 02:36:24][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 03:05:19][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [10/300] mean IoU: 0.556624, best IoU: 0.554414
+[2026-05-26 03:05:19][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 11: IoU improved to 0.556624. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 7.50847e-05
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9790    0.9790    0.9933    0.9652    0.4027    0.0067    
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7354    0.9004    0.8475    0.8475    0.8464    0.8486    0.0088    0.1536    
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1471    0.1801    0.1695    0.1695    0.1693    0.1697    0.0018    0.8307      lr=7.50847e-05
+[2026-05-26 03:07:05][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 03:35:54][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [11/300] mean IoU: 0.558292, best IoU: 0.556624
+[2026-05-26 03:35:54][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 12: IoU improved to 0.558292. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 5.63135e-05
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9591    0.0000    0.9791    0.9791    0.9931    0.9655    0.3989    0.0069    
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7360    0.9091    0.8479    0.8479    0.8510    0.8449    0.0091    0.1490    
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1472    0.1818    0.1696    0.1696    0.1702    0.1690    0.0018    0.8298      lr=5.63135e-05
+[2026-05-26 03:37:26][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 04:06:20][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [12/300] mean IoU: 0.559418, best IoU: 0.558292
+[2026-05-26 04:06:20][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 13: IoU improved to 0.559418. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 4.22351e-05
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9589    0.0000    0.9790    0.9790    0.9938    0.9647    0.4098    0.0062    
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7360    0.9019    0.8479    0.8479    0.8389    0.8571    0.0081    0.1611    
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1472    0.1804    0.1696    0.1696    0.1678    0.1714    0.0016    0.8322      lr=4.22351e-05
+[2026-05-26 04:07:53][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 04:36:37][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [13/300] mean IoU: 0.559527, best IoU: 0.559418
+[2026-05-26 04:36:37][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 14: IoU improved to 0.559527. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 3.16764e-05
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9589    0.0000    0.9790    0.9790    0.9936    0.9649    0.4070    0.0064    
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7376    0.9062    0.8490    0.8490    0.8435    0.8546    0.0084    0.1565    
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1475    0.1812    0.1698    0.1698    0.1687    0.1709    0.0017    0.8313      lr=3.16764e-05
+[2026-05-26 04:38:09][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 05:07:14][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [14/300] mean IoU: 0.561256, best IoU: 0.559527
+[2026-05-26 05:07:14][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 15: IoU improved to 0.561256. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 2.37573e-05
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9591    0.0000    0.9791    0.9791    0.9934    0.9652    0.4027    0.0066    
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7395    0.9069    0.8503    0.8503    0.8488    0.8518    0.0086    0.1512    
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1479    0.1814    0.1701    0.1701    0.1698    0.1704    0.0017    0.8302      lr=2.37573e-05
+[2026-05-26 05:08:48][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 05:37:28][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [15/300] mean IoU: 0.561353, best IoU: 0.561256
+[2026-05-26 05:37:28][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 16: IoU improved to 0.561353. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 1.78179e-05
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9934    0.9652    0.4036    0.0066    
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7409    0.9069    0.8511    0.8511    0.8489    0.8534    0.0085    0.1511    
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1482    0.1814    0.1702    0.1702    0.1698    0.1707    0.0017    0.8302      lr=1.78179e-05
+[2026-05-26 05:39:01][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 06:08:03][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [16/300] mean IoU: 0.561374, best IoU: 0.561353
+[2026-05-26 06:08:03][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 17: IoU improved to 0.561374. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 1.33635e-05
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9589    0.0000    0.9790    0.9790    0.9933    0.9652    0.4034    0.0067    
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7402    0.9113    0.8507    0.8507    0.8495    0.8520    0.0086    0.1505    
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1480    0.1823    0.1701    0.1701    0.1699    0.1704    0.0017    0.8301      lr=1.33635e-05
+[2026-05-26 06:09:36][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 06:38:07][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [17/300] mean IoU: 0.562248, best IoU: 0.561374
+[2026-05-26 06:38:07][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 18: IoU improved to 0.562248. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 1.00226e-05
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9935    0.9650    0.4050    0.0065    
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7398    0.9076    0.8505    0.8505    0.8463    0.8547    0.0084    0.1537    
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1480    0.1815    0.1701    0.1701    0.1693    0.1709    0.0017    0.8307      lr=1.00226e-05
+[2026-05-26 06:39:40][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 07:08:39][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [18/300] mean IoU: 0.562191, best IoU: 0.562248
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 7.51695e-06
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9935    0.9650    0.4049    0.0065    
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7400    0.9084    0.8506    0.8506    0.8464    0.8548    0.0084    0.1536    
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1480    0.1817    0.1701    0.1701    0.1693    0.1710    0.0017    0.8307      lr=7.51695e-06
+[2026-05-26 07:10:08][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 07:39:06][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [19/300] mean IoU: 0.562106, best IoU: 0.562248
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 5.63771e-06
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9935    0.9650    0.4050    0.0065    
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7399    0.9076    0.8505    0.8505    0.8462    0.8548    0.0084    0.1538    
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1480    0.1815    0.1701    0.1701    0.1692    0.1710    0.0017    0.8308      lr=5.63771e-06
+[2026-05-26 07:40:37][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 08:09:24][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [20/300] mean IoU: 0.562398, best IoU: 0.562248
+[2026-05-26 08:09:24][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 21: IoU improved to 0.562398. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 4.22828e-06
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9591    0.0000    0.9791    0.9791    0.9936    0.9650    0.4051    0.0064    
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7410    0.9120    0.8513    0.8513    0.8462    0.8564    0.0083    0.1538    
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1482    0.1824    0.1703    0.1703    0.1692    0.1713    0.0017    0.8308      lr=4.22828e-06
+[2026-05-26 08:11:07][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 08:52:51][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [21/300] mean IoU: 0.562878, best IoU: 0.562398
+[2026-05-26 08:52:51][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 22: IoU improved to 0.562878. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 3.17121e-06
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9591    0.0000    0.9791    0.9791    0.9932    0.9654    0.4006    0.0068    
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7422    0.9069    0.8520    0.8520    0.8531    0.8510    0.0087    0.1469    
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1484    0.1814    0.1704    0.1704    0.1706    0.1702    0.0017    0.8294      lr=3.17121e-06
+[2026-05-26 08:54:27][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 09:25:07][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [22/300] mean IoU: 0.562791, best IoU: 0.562878
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 2.37841e-06
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9591    0.0000    0.9791    0.9791    0.9932    0.9654    0.4006    0.0068    
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7422    0.9069    0.8520    0.8520    0.8529    0.8511    0.0087    0.1471    
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1484    0.1814    0.1704    0.1704    0.1706    0.1702    0.0017    0.8294      lr=2.37841e-06
+[2026-05-26 09:26:59][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 09:58:37][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [23/300] mean IoU: 0.563232, best IoU: 0.562878
+[2026-05-26 09:58:37][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 24: IoU improved to 0.563232. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 1.78381e-06
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9937    0.9648    0.4082    0.0063    
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7403    0.9055    0.8508    0.8508    0.8438    0.8580    0.0081    0.1562    
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1481    0.1811    0.1702    0.1702    0.1688    0.1716    0.0016    0.8312      lr=1.78381e-06
+[2026-05-26 10:00:21][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 10:30:11][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [24/300] mean IoU: 0.563075, best IoU: 0.563232
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 1.33786e-06
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9937    0.9648    0.4076    0.0063    
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7407    0.9055    0.8510    0.8510    0.8439    0.8583    0.0081    0.1561    
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1481    0.1811    0.1702    0.1702    0.1688    0.1717    0.0016    0.8312      lr=1.33786e-06
+[2026-05-26 10:31:52][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 11:09:20][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [25/300] mean IoU: 0.563134, best IoU: 0.563232
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 1.00339e-06
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9937    0.9648    0.4073    0.0063    
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7408    0.9055    0.8511    0.8511    0.8441    0.8582    0.0081    0.1559    
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1482    0.1811    0.1702    0.1702    0.1688    0.1716    0.0016    0.8312      lr=1.00339e-06
+[2026-05-26 11:11:22][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 11:54:13][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [26/300] mean IoU: 0.562392, best IoU: 0.563232
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 7.52543e-07
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9937    0.9648    0.4074    0.0063    
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7408    0.9055    0.8511    0.8511    0.8440    0.8582    0.0081    0.1560    
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1482    0.1811    0.1702    0.1702    0.1688    0.1716    0.0016    0.8312      lr=7.52543e-07
+[2026-05-26 11:57:52][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 12:34:19][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [27/300] mean IoU: 0.562777, best IoU: 0.563232
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 5.64408e-07
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9937    0.9649    0.4073    0.0063    
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7407    0.9055    0.8511    0.8511    0.8440    0.8582    0.0081    0.1560    
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1481    0.1811    0.1702    0.1702    0.1688    0.1716    0.0016    0.8312      lr=5.64408e-07
+[2026-05-26 12:35:50][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 13:03:54][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [28/300] mean IoU: 0.563099, best IoU: 0.563232
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 4.23306e-07
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9937    0.9648    0.4075    0.0063    
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7408    0.9055    0.8511    0.8511    0.8441    0.8582    0.0081    0.1559    
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1482    0.1811    0.1702    0.1702    0.1688    0.1716    0.0016    0.8312      lr=4.23306e-07
+[2026-05-26 13:06:30][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 13:42:17][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [29/300] mean IoU: 0.562190, best IoU: 0.563232
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 3.17479e-07
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9590    0.0000    0.9791    0.9791    0.9937    0.9648    0.4074    0.0063    
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7408    0.9055    0.8511    0.8511    0.8440    0.8583    0.0081    0.1560    
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1482    0.1811    0.1702    0.1702    0.1688    0.1717    0.0016    0.8312      lr=3.17479e-07
+[2026-05-26 13:43:58][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 14:27:57][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [30/300] mean IoU: 0.563239, best IoU: 0.563232
+[2026-05-26 14:27:57][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 31: IoU improved to 0.563239. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 2.38109e-07
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9592    0.0000    0.9792    0.9792    0.9937    0.9651    0.4049    0.0063    
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7404    0.9076    0.8508    0.8508    0.8456    0.8561    0.0083    0.1544    
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1481    0.1815    0.1702    0.1702    0.1691    0.1712    0.0017    0.8309      lr=2.38109e-07
+[2026-05-26 14:30:00][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 15:11:37][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [31/300] mean IoU: 0.562949, best IoU: 0.563239
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 1.78582e-07
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9592    0.0000    0.9792    0.9792    0.9937    0.9651    0.4046    0.0063    
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7404    0.9076    0.8509    0.8509    0.8456    0.8562    0.0083    0.1544    
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1481    0.1815    0.1702    0.1702    0.1691    0.1712    0.0017    0.8309      lr=1.78582e-07
+[2026-05-26 15:15:22][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 15:49:46][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [32/300] mean IoU: 0.562616, best IoU: 0.563239
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 1.33937e-07
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9591    0.0000    0.9791    0.9791    0.9937    0.9650    0.4051    0.0063    
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7404    0.9076    0.8508    0.8508    0.8456    0.8562    0.0083    0.1544    
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1481    0.1815    0.1702    0.1702    0.1691    0.1712    0.0017    0.8309      lr=1.33937e-07
+[2026-05-26 15:51:35][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 16:36:45][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [33/300] mean IoU: 0.562695, best IoU: 0.563239
+[2026-05-26 16:40:08][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 16:40:08][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 1.00452e-07
+[2026-05-26 16:40:08][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 16:40:08][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9592    0.0000    0.9792    0.9792    0.9937    0.9651    0.4059    0.0063    
+[2026-05-26 16:40:08][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7403    0.9076    0.8507    0.8507    0.8456    0.8559    0.0082    0.1544    
+[2026-05-26 16:40:09][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 16:40:09][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 16:40:09][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 16:40:09][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 16:40:09][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 16:40:09][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1481    0.1815    0.1701    0.1701    0.1691    0.1712    0.0016    0.8309      lr=1.00452e-07
+[2026-05-26 16:40:09][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 17:15:12][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [34/300] mean IoU: 0.562606, best IoU: 0.563239
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 7.53393e-08
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9592    0.0000    0.9791    0.9791    0.9937    0.9650    0.4052    0.0063    
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7404    0.9076    0.8508    0.8508    0.8456    0.8561    0.0083    0.1544    
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1481    0.1815    0.1702    0.1702    0.1691    0.1712    0.0017    0.8309      lr=7.53393e-08
+[2026-05-26 17:16:43][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 17:47:20][INFO] trainElse_cuda_BiSeNet.py:210 - ObjSeeker Epoch [35/300] mean IoU: 0.563284, best IoU: 0.563239
+[2026-05-26 17:47:20][INFO] trainElse_cuda_BiSeNet.py:230 - [Best Updated] Epoch 36: IoU improved to 0.563284. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:634 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:636 - LR: 5.65045e-08
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:637 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:642 - background     0.9582    0.0000    0.9787    0.9787    0.9950    0.9629    0.4320    0.0050    
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:642 - car            0.7294    0.8939    0.8435    0.8435    0.8123    0.8773    0.0066    0.1877    
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:642 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:642 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:642 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:642 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:653 - ---------------------------------------------
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:654 - 平均(前景)         0.1459    0.1788    0.1687    0.1687    0.1625    0.1755    0.0013    0.8375      lr=5.65045e-08
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:666 - =======================================================
+
+[2026-05-26 17:48:57][INFO] trainElse_cuda_BiSeNet.py:816 - Early stop: lr below 1e-06 for 10 consecutive epochs.

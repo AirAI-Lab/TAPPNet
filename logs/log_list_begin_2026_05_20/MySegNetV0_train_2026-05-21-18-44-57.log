@@ -1,0 +1,15 @@
+[2026-05-21 18:44:57][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-05-21 18:44:57][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-05-21 18:44:57
+[2026-05-21 18:44:57][INFO] logger.py:100 - ▶ Logging to: F:\code\logs\log_list_begin_2026_05_20\MySegNetV0_train_2026-05-21-18-44-57.log
+[2026-05-21 18:44:57][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:701 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-05-21 18:44:57][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:703 - using objseekermodel-model: RecallOrientedSegmentor
+[2026-05-21 18:44:57][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:712 - Load Pre-trained ObjSeeker Model: .\model_A520\ObjSeeker\model_ObjSeeker.pth
+[2026-05-21 18:44:58][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:743 - Load historical best IoU from meta: 0.340697 (epoch=1)

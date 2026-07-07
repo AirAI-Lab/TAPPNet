@@ -1,0 +1,28 @@
+[2026-05-21 19:16:38][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-05-21 19:16:38][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-05-21 19:16:38
+[2026-05-21 19:16:38][INFO] logger.py:100 - ▶ Logging to: F:\code\logs\log_list_begin_2026_05_20\MySegNetV0_train_2026-05-21-19-16-38.log
+[2026-05-21 19:16:38][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:713 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-05-21 19:16:38][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:715 - using objseekermodel-model: RecallOrientedSegmentor
+[2026-05-21 20:23:41][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:200 - ObjSeeker Epoch [1/100 ∈ 0/300] mean IoU: 0.344724, best IoU: -1.000000
+[2026-05-21 20:23:41][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:220 - [Best Updated] Epoch 1: IoU improved to 0.344724. Saved to: .\model_A520\ObjSeeker\model_ObjSeeker.pth
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:629 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:630 - 类别             Recall    IoU       AP        clDice    BettiErr  APLS      ConnAcc   ConnIoU   Fracture  TopoScore 
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:646 - background     0.1023    0.0060    0.0591    0.0414    115.6315  0.0331    0.4451    0.0613    0.6462    0.2449    
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:646 - car            0.3379    0.0159    0.1276    0.0271    123.9973  0.4126    0.1880    0.0061    0.9926    0.0433    
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:646 - truck          0.0088    0.5586    0.0568    0.5597    4.1540    0.7556    0.6002    0.5687    0.2282    0.5993    
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:646 - bus            0.3493    0.5559    0.4063    0.5746    12.9128   0.7032    0.6432    0.5138    0.4526    0.5940    
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:646 - van            0.0000    0.8011    0.0299    0.8011    0.4666    0.9016    0.8011    0.8011    0.0000    0.8011    
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:646 - freight_car    0.0000    1.0000    0.0000    1.0000    0.0000    1.0000    1.0000    1.0000    0.0000    1.0000    
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:650 - ---------------------------------------------
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:651 - 平均             0.1330    0.4896    0.1359    0.5007    42.8604   0.6343    0.6129    0.4918    0.3866    0.5471    
+[2026-05-21 21:21:52][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:656 - =======================================================
+

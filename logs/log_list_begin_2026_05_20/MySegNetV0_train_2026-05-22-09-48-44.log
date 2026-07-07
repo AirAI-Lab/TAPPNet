@@ -1,0 +1,15 @@
+[2026-05-22 09:48:44][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-05-22 09:48:44][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-05-22 09:48:44
+[2026-05-22 09:48:44][INFO] logger.py:100 - ▶ Logging to: F:\code\logs\log_list_begin_2026_05_20\MySegNetV0_train_2026-05-22-09-48-44.log
+[2026-05-22 09:48:44][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:715 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-05-22 09:48:44][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:717 - using objseekermodel-model: BiSeNet
+[2026-05-22 10:36:43][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:201 - ObjSeeker Epoch [0/300] mean IoU: 0.372508, best IoU: -1.000000
+[2026-05-22 10:36:44][INFO] trainElse_cuda_UsingMyNetAndLoss_v4_v520_Bi.py:221 - [Best Updated] Epoch 1: IoU improved to 0.372508. Saved to: .\model_A520_BiSeNet\ObjSeeker\model_ObjSeeker.pth

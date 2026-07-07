@@ -1,0 +1,14 @@
+[2026-07-06 18:11:56][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-07-06 18:11:56][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-07-06 18:11:56
+[2026-07-06 18:11:56][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS_TAPPNet\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-07-06-18-11-56.log
+[2026-07-06 18:11:56][INFO] TAPPNet_Vyw_v1_train.py:602 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-07-06 18:11:56][INFO] TAPPNet_Vyw_v1_train.py:604 - using objseekermodel-model: TAPPNet
+[2026-07-06 19:02:38][INFO] TAPPNet_Vyw_v1_train.py:244 - ObjSeeker Epoch [0/300] mean IoU: 0.025103, best IoU: -1.000000, quality -> alpha(RGB): 0.3777, beta(IR): 0.6223, comp: 0.5223

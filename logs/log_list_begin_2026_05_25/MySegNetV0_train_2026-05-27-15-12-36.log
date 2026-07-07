@@ -1,0 +1,13 @@
+[2026-05-27 15:12:36][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-05-27 15:12:36][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-05-27 15:12:36
+[2026-05-27 15:12:36][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS\logs\log_list_begin_2026_05_25\MySegNetV0_train_2026-05-27-15-12-36.log
+[2026-05-27 15:12:36][INFO] train_cuda_RONetV6.py:723 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-05-27 15:12:36][INFO] train_cuda_RONetV6.py:725 - using objseekermodel-model: RONet_V6

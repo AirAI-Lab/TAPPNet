@@ -1,0 +1,4 @@
+- 2026-07-06 13:51 d:/myDataManager/vscodeProject/Code_PaperTGRS/.copilot-hub/2026/07/06/13/5134-(SEA-Fusion) D_myDataManager_v.md -- Fix GSE.py tensor shape mismatches (h_kernel, v_kernel, diagonal kernels, angle averaging)
+- [2026-07-06 15:08] .copilot-hub/2026/07/06/14/4407-请把当前这个脚本中的网络换成TAPPNet，训练和测试脚本也.md — - [x] Modify TAPPNet_Vyw_v1.py forward to return (main, aux, quality_info) during training
+- 2026-07-06 14:50 d:/myDataManager/vscodeProject/Code_PaperTGRS/.copilot-hub/2026/07/06/14/4407-请把当前这个脚本中的网络换成TAPPNet，训练和测试脚本也.md — Replace RONet_V13 with TAPPNet, update forward return, add TAPPNet losses
+- 2026-07-06 16:20 d:/myDataManager/vscodeProject/Code_PaperTGRS_TAPPNet/.copilot-hub/2026/07/06/16/3206-�������Ż�#sym_AdaptiveModalFusion .md -- Optimize AdaptiveModalFusion with GSE_V2_Physics dual_modal mode

@@ -1,0 +1,24 @@
+[2026-07-07 11:06:37][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-07-07 11:06:37][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-07-07 11:06:37
+[2026-07-07 11:06:37][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS_TAPPNet\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-07-07-11-06-37.log
+[2026-07-07 11:06:37][INFO] TAPPNet_Vyw_v1_train.py:602 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-07-07 11:06:37][INFO] TAPPNet_Vyw_v1_train.py:604 - using objseekermodel-model: TAPPNet
+[2026-07-07 11:29:53][INFO] TAPPNet_Vyw_v1_train.py:244 - ObjSeeker Epoch [0/300] mean IoU: 0.074648, best IoU: -1.000000, quality -> alpha(RGB): 0.4260, beta(IR): 0.5740, comp: 0.4691
+[2026-07-07 11:29:53][INFO] TAPPNet_Vyw_v1_train.py:270 - [Best Updated] Epoch 1: IoU improved to 0.074648. Saved to: .\model_TAPPNet\ObjSeeker\model_ObjSeeker.pth
+[2026-07-07 11:31:22][INFO] TAPPNet_Vyw_v1_train.py:504 - 
+================ 二分类验证性能指标 ================
+[2026-07-07 11:31:22][INFO] TAPPNet_Vyw_v1_train.py:506 - LR: 0.00133333
+[2026-07-07 11:31:22][INFO] TAPPNet_Vyw_v1_train.py:507 - 类别             IoU       AP@0.5    F1        Dice      Recall    Prec      FPR       FNR       
+[2026-07-07 11:31:22][INFO] TAPPNet_Vyw_v1_train.py:511 - 前景(1)          0.0806    0.5296    0.1492    0.1492    0.5296    0.0868    0.4946    0.4704    
+[2026-07-07 11:31:22][INFO] TAPPNet_Vyw_v1_train.py:522 - ---------------------------------------------
+[2026-07-07 11:31:22][INFO] TAPPNet_Vyw_v1_train.py:523 - 前景IoU          0.0806    0.5296    0.1492    0.1492    0.5296    0.0868    0.4946    0.4704      lr=0.00133333
+[2026-07-07 11:31:22][INFO] TAPPNet_Vyw_v1_train.py:535 - =======================================================
+

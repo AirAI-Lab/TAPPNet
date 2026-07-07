@@ -1,0 +1,15 @@
+[2026-06-16 21:31:15][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-06-16 21:31:15][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-06-16 21:31:15
+[2026-06-16 21:31:15][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS\logs\log_list_begin_2026_05_25\MySegNetV0_train_2026-06-16-21-31-15.log
+[2026-06-16 21:31:15][INFO] train_cuda_RONetV9.py:716 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-06-16 21:31:15][INFO] train_cuda_RONetV9.py:718 - using objseekermodel-model: RONet_V9
+[2026-06-16 21:31:15][INFO] train_cuda_RONetV9.py:727 - Load Pre-trained ObjSeeker Model: .\model_A520_RONetV8\ObjSeeker\model_ObjSeeker.pth
+[2026-06-16 21:31:16][INFO] train_cuda_RONetV9.py:759 - Load historical best IoU from meta: 0.572392 (epoch=29)

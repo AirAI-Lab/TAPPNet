@@ -401,6 +401,118 @@ class IoULoss(nn.Module):
         return loss.mean(), iou.mean()
 
 
+class EnhancedOhemCELossWithDilation(nn.Module):
+    def __init__(self, thresh=0.6,  # 降低阈值，保留更多难样本
+                 n_min=1500,  # 增加难样本数量
+                 ignore_lb=255,
+                 foreground_weight=2.5,  # 提高前景权重
+                 dilation_kernel=7,  # 与网络膨胀核匹配（7x7）
+                 dilation_iterations=2):  # 增加膨胀迭代次数，扩大标签范围
+        super().__init__()
+        self.thresh = -torch.log(torch.tensor(thresh, dtype=torch.float32))
+        self.n_min = n_min
+        self.ignore_lb = ignore_lb
+        self.foreground_weight = foreground_weight
+        self.criteria = nn.CrossEntropyLoss(ignore_index=ignore_lb, reduction='none')
+
+        # 膨胀核：使用更大的矩形核（与网络的激进膨胀匹配）
+        self.dilation_kernel = dilation_kernel
+        self.dilation_iterations = dilation_iterations
+
+        # 矩形核（比十字核膨胀范围更大，更激进）
+        kernel = torch.ones((1, 1, dilation_kernel, dilation_kernel))
+        self.register_buffer('kernel', kernel)
+
+    def dilate_mask(self, mask):
+        """更激进的膨胀操作，扩大目标区域范围"""
+        mask = mask.float()
+        mask = mask.unsqueeze(1)  # [N, 1, H, W]
+
+        for _ in range(self.dilation_iterations):
+            mask = F.conv2d(
+                mask,
+                self.kernel,
+                padding=self.dilation_kernel // 2,
+                groups=1
+            )
+            mask = (mask > 0).float()  # 只要核覆盖到目标就膨胀
+
+        return mask.squeeze(1)  # [N, H, W]
+
+    def forward(self, logits, labels):
+        N, C, H, W = logits.size()
+        # 0背景，1..C-1目标，超范围标签置为忽略，避免CUDA断言
+        if labels.dtype != torch.long:
+            labels = labels.long()
+        original_labels = labels.clone()
+        invalid_mask = (original_labels < 0) | (original_labels >= C)
+        if invalid_mask.any():
+            original_labels[invalid_mask] = self.ignore_lb
+
+        # 1. 创建总目标掩码（所有非零类别都是目标）
+        total_foreground_mask = (original_labels > 0) & (original_labels != self.ignore_lb)
+
+        # 2. 更激进的标签膨胀（与网络的边缘膨胀匹配）
+        dilated_foreground_mask = self.dilate_mask(total_foreground_mask.float())
+
+        # 3. 确定膨胀区域（允许与其他类别重叠）
+        expanded_regions = (dilated_foreground_mask > 0) & ~total_foreground_mask
+
+        # 4. 创建扩展标签（重叠区域保留多个类别标记，通过损失自动学习优先级）
+        expanded_labels = original_labels.clone()
+
+        # 为每个类别单独膨胀，允许重叠（不做冲突处理）
+        for class_id in torch.unique(original_labels):
+            if class_id == 0 or class_id == self.ignore_lb:
+                continue
+
+            class_mask = (original_labels == class_id)
+            dilated_class_mask = self.dilate_mask(class_mask.float())
+            class_expanded_regions = (dilated_class_mask > 0) & ~class_mask & expanded_regions
+
+            # 直接标记，允许与其他类别的膨胀区域重叠
+            expanded_labels[class_expanded_regions] = class_id
+
+        # 5. 计算基础损失
+        loss = self.criteria(logits, expanded_labels).view(-1)
+        total_count = loss.numel()
+
+        # 6. 强化权重策略（重点关注边缘和重叠区域）
+        original_foreground = total_foreground_mask.view(-1)
+        expanded_foreground = expanded_regions.view(-1)
+
+        # 原始目标区域：最高权重
+        if original_foreground.sum() > 0:
+            loss[original_foreground] *= self.foreground_weight
+
+        # 膨胀区域（包括重叠区）：更高权重（比原始区域稍低但比之前版本高）
+        if expanded_foreground.sum() > 0:
+            loss[expanded_foreground] *= (self.foreground_weight * 0.8)  # 从0.7提高到0.8
+
+        # 7. 更宽松的OHEM策略（保留更多难样本）
+        loss_sorted, _ = torch.sort(loss, descending=True)
+        # 降低筛选阈值，确保更多边缘样本被保留
+        if loss_sorted.numel() > self.n_min and loss_sorted[self.n_min] > self.thresh:
+            loss = loss[loss > self.thresh]
+        else:
+            loss = loss_sorted[:self.n_min]
+
+        if loss.numel() == 0:
+            zero = torch.tensor(0.0, device=logits.device)
+            return zero, {'ohem_keep': 0.0, 'fg_ratio': 0.0}
+
+        loss_mean = torch.mean(loss)
+        with torch.no_grad():
+            valid_mask = (original_labels != self.ignore_lb)
+            fg_ratio = float(((original_labels > 0) & valid_mask).float().mean().item())
+            ohem_keep = float(loss.numel() / max(total_count, 1))
+        return loss_mean, {'ohem_keep': ohem_keep, 'fg_ratio': fg_ratio}
+
+
+
+    
+
+
 class GeneralizedDiceLoss(nn.Module):
     """
     🔥 通用骰子损失 (GDL) → 专门解决极端类别不平衡
@@ -601,3 +713,53 @@ class Sobelxy(nn.Module):
         gx = F.conv2d(x, self.kernel_x, padding=1)
         gy = F.conv2d(x, self.kernel_y, padding=1)
         return torch.sqrt(gx**2 + gy**2 + 1e-6)
+
+# ===================== TAPPNet losses =====================
+
+class QualityRegularizationLoss(nn.Module):
+    def __init__(self, lambda_entropy=0.1, lambda_comp=0.05):
+        super().__init__()
+        self.lambda_entropy = lambda_entropy
+        self.lambda_comp = lambda_comp
+
+    def forward(self, quality_info):
+        alpha = quality_info['alpha']
+        beta = quality_info['beta']
+        comp = quality_info['comp']
+        B = alpha.shape[0]
+        probs = torch.stack([alpha.view(B), beta.view(B)], dim=1)
+        probs = torch.softmax(probs, dim=1)
+        entropy = -(probs * torch.log(probs + 1e-8)).sum(dim=1).mean()
+        comp_val = comp.view(B).mean()
+        comp_loss = 1.0 - comp_val
+        loss = self.lambda_entropy * entropy + self.lambda_comp * comp_loss
+        with torch.no_grad():
+            stat = {'q_entropy': entropy.item(), 'q_comp': comp_val.item(), 'q_alpha': alpha.mean().item(), 'q_beta': beta.mean().item()}
+        return loss, stat
+
+class TAPPNetCompositeLoss(nn.Module):
+    def __init__(self, base_losses=None, base_weights=None, lambda_quality=0.1):
+        super().__init__()
+        self.base_losses = base_losses or []
+        n = len(self.base_losses)
+        self.base_weights = base_weights or [1.0 / max(n, 1)] * n
+        self.lambda_quality = lambda_quality
+        self.quality_loss = QualityRegularizationLoss() if lambda_quality > 0 else None
+
+    def forward(self, logits, target, quality_info=None):
+        total_loss = 0.0
+        combined_stat = {}
+        for i, (loss_fn, w) in enumerate(zip(self.base_losses, self.base_weights)):
+            l, s = loss_fn(logits, target)
+            total_loss = total_loss + w * l
+            if isinstance(s, dict):
+                for k, v in s.items():
+                    combined_stat['loss' + str(i) + '_' + str(k)] = v
+            else:
+                combined_stat['loss' + str(i)] = s.item() if hasattr(s, 'item') else s
+        if self.quality_loss is not None and quality_info is not None:
+            q_loss, q_stat = self.quality_loss(quality_info)
+            total_loss = total_loss + self.lambda_quality * q_loss
+            combined_stat.update(q_stat)
+        return total_loss, combined_stat
+

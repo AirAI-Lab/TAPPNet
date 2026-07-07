@@ -1,0 +1,214 @@
+[2026-06-18 20:55:18][INFO] logger.py:88 - 
+  ██████╗ ██╗   ██╗██████╗  █████╗
+ ██╔════╝ ██║   ██║██╔══██╗██╔══██╗
+ ██║  ███╗██║   ██║██║  ██║███████║
+ ██║   ██║██║   ██║██║  ██║██╔══██║
+ ╚██████╔╝╚██████╔╝██████╔╝██║  ██║
+  ╚═════╝  ╚═════╝ ╚═════╝ ╚═╝  ╚═╝
+    
+[2026-06-18 20:55:18][INFO] logger.py:97 - ▶ NVIDIA CUDA Accelerated (v12.1) 2026-06-18 20:55:18
+[2026-06-18 20:55:18][INFO] logger.py:100 - ▶ Logging to: D:\myDataManager\vscodeProject\Code_PaperTGRS\logs\log_list_begin_2026_06_16\MySegNetV0_train_2026-06-18-20-55-18.log
+[2026-06-18 20:55:18][INFO] train_cuda_RONetV9.py:716 - objseekermodel Training begin>>>----------------------------------------------------------------------------
+
+[2026-06-18 20:55:18][INFO] train_cuda_RONetV9.py:718 - using objseekermodel-model: RONet_V9
+[2026-06-18 21:38:20][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [0/300] mean IoU: 0.453721, best IoU: -1.000000
+[2026-06-18 21:38:20][INFO] train_cuda_RONetV9.py:222 - [Best Updated] Epoch 1: IoU improved to 0.453721. Saved to: .\model_A520_RONetV9\ObjSeeker\model_ObjSeeker.pth
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:628 - LR: 0.00133333
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:634 - background     0.9462    0.0000    0.9723    0.9723    0.9930    0.9525    0.5568    0.0070    
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:634 - car            0.5236    0.5642    0.6873    0.6873    0.6096    0.7876    0.0096    0.3904    
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.1047    0.1128    0.1375    0.1375    0.1219    0.1575    0.0019    0.8781      lr=0.00133333
+[2026-06-18 21:40:16][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-18 22:17:10][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [1/300] mean IoU: 0.492947, best IoU: 0.453721
+[2026-06-18 22:17:10][INFO] train_cuda_RONetV9.py:222 - [Best Updated] Epoch 2: IoU improved to 0.492947. Saved to: .\model_A520_RONetV9\ObjSeeker\model_ObjSeeker.pth
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:628 - LR: 0.001
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:634 - background     0.9542    0.0000    0.9765    0.9765    0.9921    0.9615    0.4474    0.0079    
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:634 - car            0.6452    0.7720    0.7843    0.7843    0.7658    0.8038    0.0109    0.2342    
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.1290    0.1544    0.1569    0.1569    0.1532    0.1608    0.0022    0.8468      lr=0.001
+[2026-06-18 22:18:49][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-18 22:53:45][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [2/300] mean IoU: 0.516187, best IoU: 0.492947
+[2026-06-18 22:53:45][INFO] train_cuda_RONetV9.py:222 - [Best Updated] Epoch 3: IoU improved to 0.516187. Saved to: .\model_A520_RONetV9\ObjSeeker\model_ObjSeeker.pth
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:628 - LR: 0.00075
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:634 - background     0.9570    0.0000    0.9780    0.9780    0.9940    0.9626    0.4343    0.0060    
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:634 - car            0.6798    0.8348    0.8094    0.8094    0.7847    0.8356    0.0090    0.2153    
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.1360    0.1670    0.1619    0.1619    0.1569    0.1671    0.0018    0.8431      lr=0.00075
+[2026-06-18 22:55:23][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-18 23:30:08][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [3/300] mean IoU: 0.528578, best IoU: 0.516187
+[2026-06-18 23:30:08][INFO] train_cuda_RONetV9.py:222 - [Best Updated] Epoch 4: IoU improved to 0.528578. Saved to: .\model_A520_RONetV9\ObjSeeker\model_ObjSeeker.pth
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:628 - LR: 0.0005625
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:634 - background     0.9581    0.0000    0.9786    0.9786    0.9929    0.9648    0.4076    0.0071    
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:634 - car            0.7058    0.8622    0.8275    0.8275    0.8264    0.8286    0.0100    0.1736    
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.1412    0.1724    0.1655    0.1655    0.1653    0.1657    0.0020    0.8347      lr=0.0005625
+[2026-06-18 23:31:48][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-19 01:21:47][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [4/300] mean IoU: 0.534253, best IoU: 0.528578
+[2026-06-19 01:21:47][INFO] train_cuda_RONetV9.py:222 - [Best Updated] Epoch 5: IoU improved to 0.534253. Saved to: .\model_A520_RONetV9\ObjSeeker\model_ObjSeeker.pth
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:628 - LR: 0.000421875
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:634 - background     0.9580    0.0000    0.9786    0.9786    0.9930    0.9645    0.4111    0.0070    
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:634 - car            0.7067    0.8600    0.8282    0.8282    0.8242    0.8322    0.0097    0.1758    
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.1413    0.1720    0.1656    0.1656    0.1648    0.1664    0.0019    0.8352      lr=0.000421875
+[2026-06-19 01:26:55][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-19 03:27:54][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [5/300] mean IoU: 0.534857, best IoU: 0.534253
+[2026-06-19 03:27:55][INFO] train_cuda_RONetV9.py:222 - [Best Updated] Epoch 6: IoU improved to 0.534857. Saved to: .\model_A520_RONetV9\ObjSeeker\model_ObjSeeker.pth
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:628 - LR: 0.000316406
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:634 - background     0.9183    0.0000    0.9574    0.9574    1.0000    0.9183    1.0000    0.0000    
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:634 - car            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000      lr=0.000316406
+[2026-06-19 03:33:02][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-19 05:33:51][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [6/300] mean IoU: 0.531898, best IoU: 0.534857
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:628 - LR: 0.000237305
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:634 - background     0.9184    0.0000    0.9574    0.9574    1.0000    0.9184    1.0000    0.0000    
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:634 - car            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000      lr=0.000237305
+[2026-06-19 05:38:57][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-19 07:08:59][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [7/300] mean IoU: 0.532770, best IoU: 0.534857
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:628 - LR: 0.000177979
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:634 - background     0.9183    0.0000    0.9574    0.9574    1.0000    0.9183    1.0000    0.0000    
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:634 - car            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000      lr=0.000177979
+[2026-06-19 07:10:39][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-19 07:45:36][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [8/300] mean IoU: 0.532872, best IoU: 0.534857
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:628 - LR: 0.000133484
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:634 - background     0.9183    0.0000    0.9574    0.9574    1.0000    0.9183    1.0000    0.0000    
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:634 - car            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000      lr=0.000133484
+[2026-06-19 07:47:16][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-19 08:20:28][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [9/300] mean IoU: 0.041599, best IoU: 0.534857
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:628 - LR: 0.000100113
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:634 - background     0.9185    0.0000    0.9575    0.9575    1.0000    0.9185    1.0000    0.0000    
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:634 - car            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000      lr=0.000100113
+[2026-06-19 08:22:08][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-19 08:55:18][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [10/300] mean IoU: 0.033018, best IoU: 0.534857
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:628 - LR: 7.50847e-05
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:634 - background     0.9184    0.0000    0.9575    0.9575    1.0000    0.9184    1.0000    0.0000    
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:634 - car            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000      lr=7.50847e-05
+[2026-06-19 08:57:03][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-19 09:30:15][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [11/300] mean IoU: 0.033018, best IoU: 0.534857
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:628 - LR: 5.63135e-05
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:634 - background     0.9184    0.0000    0.9574    0.9574    1.0000    0.9184    1.0000    0.0000    
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:634 - car            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000      lr=5.63135e-05
+[2026-06-19 09:31:54][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
+[2026-06-19 11:12:48][INFO] train_cuda_RONetV9.py:202 - ObjSeeker Epoch [12/300] mean IoU: 0.033018, best IoU: 0.534857
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:626 - 
+================ ObjSeeker 分割性能指标 ================
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:628 - LR: 4.22351e-05
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:629 - 类别             IoU       AP@0.5    F1        DICE      Recall    Precision FPR       FNR       
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:634 - background     0.9184    0.0000    0.9574    0.9574    1.0000    0.9184    1.0000    0.0000    
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:634 - car            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:634 - truck          0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:634 - bus            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:634 - van            0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:634 - freight_car    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000    
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:645 - ---------------------------------------------
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:646 - 平均(前景)         0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    1.0000      lr=4.22351e-05
+[2026-06-19 11:14:34][INFO] train_cuda_RONetV9.py:658 - =======================================================
+
